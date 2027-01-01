@@ -396,13 +396,27 @@ def run_senescence_analysis(data_dir: str = "data/v2") -> Dict[str, Any]:
     }
 
 
+def main() -> None:
+    import argparse
+    import json_output
+
+    ap = argparse.ArgumentParser(description="Analyze how scientific papers age.")
+    ap.add_argument("--data-dir", default="data/v2")
+    ap.add_argument("--json", action="store_true", help="Print the full result as JSON.")
+    args = ap.parse_args()
+
+    def render(res):
+        print("=== FLORA ===", res["replication_senescence"]["flora"]["overall_successful_pct"], "% success,", res["replication_senescence"]["flora"]["overall_failed_pct"], "% failed")
+        print("=== RPP ===", res["replication_senescence"]["rpp"]["mean_shrinkage_pct"], "% effect shrinkage,", res["replication_senescence"]["rpp"]["weaker_in_replication_pct"], "% weaker")
+        z = res["zombie_citations"]
+        print("=== ZOMBIE ===", z["eligible_retracted_papers"], "papers, post-retraction share:", z["post_retraction_citation_share_pct"], "%, half-life:", z["zombie_half_life_years"], "yr, R2:", z["decay_fit_r2"])
+        print("=== RW SURVIVAL ===", {k: (v["n"], v["median_years_to_retraction"]) for k, v in z["retraction_survival"]["curves"].items()})
+        print("=== CLOCK ===")
+        for r in res["aging_clock_examples"][:6]:
+            print(f"  {r['label'][:42]:42s} chron={r['chronological_age']:4.1f} bio={r['biological_age']:4.1f} accel={r['age_acceleration']:+5.1f} [{r['stage']}]")
+
+    json_output.run(args.json, lambda: run_senescence_analysis(data_dir=args.data_dir), render)
+
+
 if __name__ == "__main__":
-    res = run_senescence_analysis()
-    print("=== FLORA ===", res["replication_senescence"]["flora"]["overall_successful_pct"], "% success,", res["replication_senescence"]["flora"]["overall_failed_pct"], "% failed")
-    print("=== RPP ===", res["replication_senescence"]["rpp"]["mean_shrinkage_pct"], "% effect shrinkage,", res["replication_senescence"]["rpp"]["weaker_in_replication_pct"], "% weaker")
-    z = res["zombie_citations"]
-    print("=== ZOMBIE ===", z["eligible_retracted_papers"], "papers, post-retraction share:", z["post_retraction_citation_share_pct"], "%, half-life:", z["zombie_half_life_years"], "yr, R2:", z["decay_fit_r2"])
-    print("=== RW SURVIVAL ===", {k: (v["n"], v["median_years_to_retraction"]) for k, v in z["retraction_survival"]["curves"].items()})
-    print("=== CLOCK ===")
-    for r in res["aging_clock_examples"][:6]:
-        print(f"  {r['label'][:42]:42s} chron={r['chronological_age']:4.1f} bio={r['biological_age']:4.1f} accel={r['age_acceleration']:+5.1f} [{r['stage']}]")
+    main()

@@ -577,10 +577,31 @@ def run_coevolution(
     }
 
 
+def main() -> None:
+    import argparse
+    import json_output
+
+    ap = argparse.ArgumentParser(description="Run the co-evolutionary arms race.")
+    ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--generations", type=int, default=20)
+    ap.add_argument("--pop-size", type=int, default=48)
+    ap.add_argument("--data-dir", default="data/v2")
+    ap.add_argument("--json", action="store_true", help="Print the full result as JSON.")
+    args = ap.parse_args()
+
+    def render(res):
+        import json
+        print(json.dumps(res["headline"], indent=2))
+        print("GT cases:")
+        for c in res["ground_truth"]["cases"]:
+            print(f"  {c['name']:46s} truth={c['ground_truth']:20s} meta={c['meta_score']:.3f} top={c['max_detector']}({c['max_detector_score']:.2f})")
+
+    json_output.run(
+        args.json,
+        lambda: run_coevolution(generations=args.generations, pop_size=args.pop_size, seed=args.seed, data_dir=args.data_dir),
+        render,
+    )
+
+
 if __name__ == "__main__":
-    import json
-    res = run_coevolution(generations=20, pop_size=48, seed=42)
-    print(json.dumps(res["headline"], indent=2))
-    print("GT cases:")
-    for c in res["ground_truth"]["cases"]:
-        print(f"  {c['name']:46s} truth={c['ground_truth']:20s} meta={c['meta_score']:.3f} top={c['max_detector']}({c['max_detector_score']:.2f})")
+    main()

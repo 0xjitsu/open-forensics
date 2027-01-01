@@ -1,4 +1,6 @@
-# open-forensics (v2-evolution)
+# open-forensics
+
+**New here? [Play with it](PLAY.md)** — a simple guide to all three games. Agents can start with [AGENTS.md](AGENTS.md) or [llms.txt](llms.txt).
 
 Open-source research forensics: from one-command paper screening (v1) to **Red Queen co-evolution**, **Sonoluminescence forensics**, and a **Scientific Senescence Aging Clock** (v2).
 
@@ -18,8 +20,7 @@ Open-source research forensics: from one-command paper screening (v1) to **Red Q
 
 # v2: reproduce the full arms-race, sonoluminescence, and senescence benchmarks
 pip install -r requirements-lock.txt
-python3 scripts/download_v2_data.py
-make reproduce
+python3 scripts/download_v2_data.py && make reproduce
 ```
 
 See [VALIDATION.md](VALIDATION.md) for how to verify every number and submit a forger or detector to `leaderboard/`.

@@ -13,6 +13,16 @@ DEST = os.path.join(HERE, "data", "retraction_watch.csv")
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--json", action="store_true", help="Print machine-readable JSON.")
+    args = ap.parse_args()
+    sys.path.insert(0, HERE)
+    import json_output
+    json_output.run(args.json, download, lambda _: None)
+
+
+def download():
     os.makedirs(os.path.dirname(DEST), exist_ok=True)
     tmp = DEST + ".part"
     req = urllib.request.Request(URL, headers={"User-Agent": "open-forensics"})
@@ -29,6 +39,7 @@ def main():
         sys.exit("Downloaded file does not look like the Retraction Watch CSV.")
     os.replace(tmp, DEST)
     print("Saved", DEST, "({:,} bytes)".format(os.path.getsize(DEST)))
+    return {"files": [{"path": DEST, "bytes": os.path.getsize(DEST)}]}
 
 
 if __name__ == "__main__":

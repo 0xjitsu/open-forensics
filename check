@@ -1,7 +1,18 @@
 #!/usr/bin/env bash
-# One command: ./check <PDF | DOI | arXiv id | PMC id>
+# One command: ./check <PDF | DOI | arXiv id | PMC id> [--json]
 set -euo pipefail
+# Preserve relative PDF paths when the caller runs this command from another folder.
+if [ "$#" -gt 0 ] && [ -f "$1" ]; then
+  first="$(cd "$(dirname "$1")" && pwd)/$(basename "$1")"
+  shift
+  set -- "$first" "$@"
+fi
 cd "$(dirname "$0")"
 if [ $# -lt 1 ]; then echo "usage: ./check <PDF path | DOI | arXiv id | PMC id>"; exit 1; fi
+for arg in "$@"; do
+  if [ "$arg" = "--json" ] || [ "$arg" = "--help" ] || [ "$arg" = "-h" ]; then
+    exec python3 forensics.py "$@"
+  fi
+done
 out=$(python3 forensics.py "$@")
 echo "Report: $out"

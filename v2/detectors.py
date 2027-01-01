@@ -643,3 +643,20 @@ class MetaDetector:
     def normalized_weights(self) -> Dict[str, float]:
         s = float(np.sum(self.w)) + 1e-12
         return {name: round(float(self.w[i] / s), 4) for i, name in enumerate(DETECTOR_NAMES[: len(self.w)])}
+
+
+def main() -> None:
+    import argparse
+    import json_output
+    from v2.play import bubble, render
+
+    ap = argparse.ArgumentParser(description="Run the sonoluminescence detector.")
+    ap.add_argument("--csv", help="CSV file with a header and numeric columns.")
+    ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--json", action="store_true", help="Print machine-readable JSON.")
+    args = ap.parse_args()
+    json_output.run(args.json, lambda: bubble(args), render)
+
+
+if __name__ == "__main__":
+    main()

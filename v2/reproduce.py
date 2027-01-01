@@ -61,7 +61,13 @@ def main() -> None:
     ap.add_argument("--pop-size", type=int, default=48)
     ap.add_argument("--data-dir", default="data/v2")
     ap.add_argument("--out-dir", default="results")
+    ap.add_argument("--json", action="store_true", help="Print machine-readable JSON.")
     args = ap.parse_args()
+    import json_output
+    json_output.run(args.json, lambda: reproduce(args), lambda _: None)
+
+
+def reproduce(args: argparse.Namespace) -> dict:
 
     os.makedirs(args.out_dir, exist_ok=True)
     arms_race = run_coevolution(generations=args.generations, pop_size=args.pop_size, seed=args.seed, data_dir=args.data_dir)
@@ -80,6 +86,7 @@ def main() -> None:
     md_path = os.path.join(args.out_dir, "SUMMARY.md")
     write_summary_md(out, md_path)
     print(f"Wrote {json_path} and {md_path}")
+    return out
 
 
 if __name__ == "__main__":

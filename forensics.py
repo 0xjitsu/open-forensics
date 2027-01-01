@@ -503,6 +503,7 @@ def main():
     ap.add_argument("input", help="PDF path, DOI, arXiv id or PMC id")
     ap.add_argument("--out", default=os.path.join(HERE, "reports"))
     ap.add_argument("--offline", action="store_true", help="skip online lookups (Crossref)")
+    ap.add_argument("--json", action="store_true", help="print the report as JSON")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     work = os.path.join(HERE, "papers", "fetched")
@@ -520,11 +521,23 @@ def main():
     md = build_report(a.input, kind, info, retr, stats_rows, grim_rows, tort)
     md_path = os.path.join(a.out, name + ".md")
     open(md_path, "w").write(md)
-    json.dump({"input": a.input, "kind": kind, "info": {k: v for k, v in info.items() if k != "text"},
-               "retraction": retr, "statcheck": stats_rows, "grim": grim_rows, "tortured": tort},
-              open(os.path.join(a.out, name + ".json"), "w"), indent=2, ensure_ascii=False)
+    result = {"input": a.input, "kind": kind, "info": {k: v for k, v in info.items() if k != "text"},
+              "retraction": retr, "statcheck": stats_rows, "grim": grim_rows, "tortured": tort}
+    json_path = os.path.join(a.out, name + ".json")
+    with open(json_path, "w") as fh:
+        json.dump(result, fh, indent=2, ensure_ascii=False)
+    if a.json:
+        return {**result, "markdown_path": md_path, "json_path": json_path}
     print(md_path)
 
 
+def cli():
+    if "--json" in sys.argv[1:]:
+        import json_output
+        json_output.run(True, main, None)
+    else:
+        main()
+
+
 if __name__ == "__main__":
-    main()
+    cli()

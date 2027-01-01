@@ -1,0 +1,26 @@
+# open-forensics
+
+> Free, local research-integrity screening, adversarial detection benchmarks, sonoluminescence forensics, and analysis of how scientific papers age. Outputs are flags to check, not accusations.
+
+Install with `python3 -m pip install -r requirements-lock.txt`. Run commands from the repository root. Append `--json` to the commands below for a single JSON document on stdout; warnings go to stderr.
+
+## Commands and JSON outputs
+
+- `./check <PDF|DOI|arXiv|PMC> --json`: paper report with `input`, `kind`, `info`, `retraction`, `statcheck`, `grim`, `tortured`, `markdown_path`, and `json_path`. Optional: `--out <directory>`, `--offline` (skips Crossref).
+- `python3 -m v2.play race --json`: `game`, `seed`, `generations` (each with `generation`, `ensemble_auc`, `forger_evasion`, `dominant_species`), `note`.
+- `python3 -m v2.play bubble [--csv <file>] --json`: `game`, `seed`, `samples` (named objects with `score`, `spectral_flash`, `collapse_flash`, and curves), `note`. CSV needs a header and at least 12 numeric rows.
+- `python3 -m v2.play aging [--saved] --json`: `game`, `source`, `replication`, `zombie_citations`, `aging_clock_examples`, `note`.
+- `python3 scripts/download_v2_data.py --json`: downloads about 84 MB of public data; returns `files` with `path` and `bytes`. `python3 scripts/get_retraction_watch.py --json` returns the same structure.
+- `python3 -m v2.reproduce --out-dir <directory> --json`: full result with `version`, `seed`, `generated_at`, `arms_race`, and `senescence`; requires downloaded data. Defaults to writing into `results/`.
+- `python3 -m v2.arms_race --json`: returns `headline`, `generation_logs`, `ground_truth`, `sonoluminescence_showcase`, and run settings.
+- `python3 -m v2.detectors [--csv <file>] --json`: same output as the bubble game.
+- `python3 -m v2.senescence --json`: returns `replication_senescence`, `zombie_citations`, and `aging_clock_examples`; requires downloaded data.
+- `python3 -m v2.score_submission --mode detector|forger --module leaderboard.starter --json`: scores a local entry. Both modes return `mode`, `module`, `seed`, and `n_samples`. Detector mode adds `roc_auc`; forger mode adds `mean_evasion` and `ensemble_roc_auc`.
+
+## Docs
+
+- [Agent guide](https://github.com/0xjitsu/open-forensics/blob/main/AGENTS.md): detailed inputs, outputs, and contribution rules.
+- [Play guide](https://github.com/0xjitsu/open-forensics/blob/main/PLAY.md): plain-language introduction.
+- [Skill](https://github.com/0xjitsu/open-forensics/blob/main/SKILL.md): instructions for checking papers and entering the leaderboard.
+- [Validation](https://github.com/0xjitsu/open-forensics/blob/main/VALIDATION.md): data sources and reproduction steps.
+- [Reference results](https://github.com/0xjitsu/open-forensics/blob/main/results/v2_results.json): saved benchmark output.

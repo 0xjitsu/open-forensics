@@ -5,16 +5,16 @@
 ## 1. One-Command Replication
 
 ```bash
-git clone -b v2-evolution https://github.com/0xjitsu/open-forensics.git
+git clone https://github.com/0xjitsu/open-forensics.git
 cd open-forensics
 pip install -r requirements-lock.txt
-python3 scripts/download_v2_data.py   # downloads FORRT FLORA + Retraction Watch CSV
-make reproduce
+# downloads FORRT FLORA + Retraction Watch CSV, then runs the benchmarks and tests
+python3 scripts/download_v2_data.py && make reproduce
 ```
 
 What `make reproduce` runs (deterministic with `--seed 42`):
 1. `python3 -m v2.reproduce --seed 42 --generations 20 --pop-size 48` — runs the 20-generation Red Queen co-evolution benchmark, the Sonoluminescence ablation, the real ground-truth calibration, and the Scientific Senescence & Aging Clock. Writes `results/v2_results.json` and `results/SUMMARY.md`.
-2. `python3 -m unittest discover -s tests -v` — runs all 14 unit and determinism tests (v1 + v2).
+2. `python3 -m unittest discover -s tests -v` — runs all 19 unit, JSON-output, and determinism tests (v1 + v2).
 
 ## 2. How to Verify Every Number
 
