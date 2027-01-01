@@ -1,0 +1,1723 @@
+{
+  "version": "2.0.0",
+  "seed": 42,
+  "generated_at": "2027-01-01T09:09:23Z",
+  "arms_race": {
+    "seed": 42,
+    "generations": 20,
+    "pop_size": 48,
+    "headline": {
+      "gen1_ensemble_auc": 0.8483,
+      "final_ensemble_auc": 0.373,
+      "mean_ensemble_auc": 0.4965,
+      "mean_sono_standalone_auc": 0.6239,
+      "mean_sono_delta_auc": 0.183,
+      "final_sono_delta_auc": 0.1578,
+      "gen1_evasion": 0.1771,
+      "final_evasion": 0.5077,
+      "final_dominant_species": "p_hacked_brittle",
+      "ground_truth_auc": 0.6574
+    },
+    "generation_logs": [
+      {
+        "generation": 1,
+        "ensemble_auc": 0.8483,
+        "no_sono_auc": 0.7943,
+        "sono_delta_auc": 0.054,
+        "sono_standalone_auc": 0.5938,
+        "best_single_detector": "statcheck",
+        "best_single_auc": 0.625,
+        "forger_evasion": 0.1771,
+        "dominant_species": "random_uniform",
+        "species_counts": {
+          "random_uniform": 6,
+          "benford_breaking": 6,
+          "copy_paste_jitter": 6,
+          "digit_preference": 6,
+          "sd_too_small": 6,
+          "grim_violating": 6,
+          "p_hacked_brittle": 6,
+          "llm_style_smooth": 6
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.1429,
+          "sprite": 0.1429,
+          "benford_terminal": 0.1429,
+          "carlisle_variance": 0.1429,
+          "statcheck": 0.1429,
+          "duplicate_rows": 0.1429,
+          "sonoluminescence": 0.1429
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5625,
+          "sprite": 0.5,
+          "benford_terminal": 0.5317,
+          "carlisle_variance": 0.5829,
+          "statcheck": 0.625,
+          "duplicate_rows": 0.4991,
+          "sonoluminescence": 0.5938
+        }
+      },
+      {
+        "generation": 2,
+        "ensemble_auc": 0.6764,
+        "no_sono_auc": 0.5295,
+        "sono_delta_auc": 0.1469,
+        "sono_standalone_auc": 0.7038,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.7038,
+        "forger_evasion": 0.5062,
+        "dominant_species": "llm_style_smooth",
+        "species_counts": {
+          "random_uniform": 2,
+          "benford_breaking": 1,
+          "copy_paste_jitter": 5,
+          "digit_preference": 4,
+          "sd_too_small": 6,
+          "grim_violating": 1,
+          "p_hacked_brittle": 12,
+          "llm_style_smooth": 17
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.1566,
+          "sprite": 0.0246,
+          "benford_terminal": 0.1063,
+          "carlisle_variance": 0.1406,
+          "statcheck": 0.3413,
+          "duplicate_rows": 0.0246,
+          "sonoluminescence": 0.2059
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5002,
+          "sprite": 0.5,
+          "benford_terminal": 0.4043,
+          "carlisle_variance": 0.6029,
+          "statcheck": 0.5208,
+          "duplicate_rows": 0.3455,
+          "sonoluminescence": 0.7038
+        }
+      },
+      {
+        "generation": 3,
+        "ensemble_auc": 0.6424,
+        "no_sono_auc": 0.4256,
+        "sono_delta_auc": 0.2168,
+        "sono_standalone_auc": 0.7489,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.7489,
+        "forger_evasion": 0.5168,
+        "dominant_species": "llm_style_smooth",
+        "species_counts": {
+          "random_uniform": 1,
+          "benford_breaking": 1,
+          "copy_paste_jitter": 3,
+          "digit_preference": 0,
+          "sd_too_small": 3,
+          "grim_violating": 0,
+          "p_hacked_brittle": 18,
+          "llm_style_smooth": 22
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0944,
+          "sprite": 0.0216,
+          "benford_terminal": 0.0247,
+          "carlisle_variance": 0.2585,
+          "statcheck": 0.2219,
+          "duplicate_rows": 0.0216,
+          "sonoluminescence": 0.3575
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5,
+          "sprite": 0.5,
+          "benford_terminal": 0.3789,
+          "carlisle_variance": 0.5232,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.3249,
+          "sonoluminescence": 0.7489
+        }
+      },
+      {
+        "generation": 4,
+        "ensemble_auc": 0.6111,
+        "no_sono_auc": 0.3192,
+        "sono_delta_auc": 0.2919,
+        "sono_standalone_auc": 0.7444,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.7444,
+        "forger_evasion": 0.4882,
+        "dominant_species": "llm_style_smooth",
+        "species_counts": {
+          "random_uniform": 1,
+          "benford_breaking": 2,
+          "copy_paste_jitter": 1,
+          "digit_preference": 0,
+          "sd_too_small": 0,
+          "grim_violating": 0,
+          "p_hacked_brittle": 20,
+          "llm_style_smooth": 24
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.1292,
+          "sprite": 0.0238,
+          "benford_terminal": 0.0238,
+          "carlisle_variance": 0.1847,
+          "statcheck": 0.2596,
+          "duplicate_rows": 0.0238,
+          "sonoluminescence": 0.3551
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.4896,
+          "sprite": 0.5,
+          "benford_terminal": 0.3322,
+          "carlisle_variance": 0.5562,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.2804,
+          "sonoluminescence": 0.7444
+        }
+      },
+      {
+        "generation": 5,
+        "ensemble_auc": 0.635,
+        "no_sono_auc": 0.3776,
+        "sono_delta_auc": 0.2574,
+        "sono_standalone_auc": 0.679,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.679,
+        "forger_evasion": 0.5085,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 1,
+          "benford_breaking": 5,
+          "copy_paste_jitter": 1,
+          "digit_preference": 1,
+          "sd_too_small": 0,
+          "grim_violating": 0,
+          "p_hacked_brittle": 28,
+          "llm_style_smooth": 12
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0252,
+          "sprite": 0.0252,
+          "benford_terminal": 0.0252,
+          "carlisle_variance": 0.1915,
+          "statcheck": 0.3221,
+          "duplicate_rows": 0.0252,
+          "sonoluminescence": 0.3855
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5,
+          "sprite": 0.5,
+          "benford_terminal": 0.4484,
+          "carlisle_variance": 0.4789,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.3281,
+          "sonoluminescence": 0.679
+        }
+      },
+      {
+        "generation": 6,
+        "ensemble_auc": 0.5796,
+        "no_sono_auc": 0.3103,
+        "sono_delta_auc": 0.2693,
+        "sono_standalone_auc": 0.6461,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.6461,
+        "forger_evasion": 0.5019,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 0,
+          "benford_breaking": 4,
+          "copy_paste_jitter": 1,
+          "digit_preference": 1,
+          "sd_too_small": 1,
+          "grim_violating": 0,
+          "p_hacked_brittle": 37,
+          "llm_style_smooth": 4
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.085,
+          "sprite": 0.0304,
+          "benford_terminal": 0.0304,
+          "carlisle_variance": 0.0876,
+          "statcheck": 0.372,
+          "duplicate_rows": 0.0304,
+          "sonoluminescence": 0.3643
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.4792,
+          "sprite": 0.5,
+          "benford_terminal": 0.3728,
+          "carlisle_variance": 0.4835,
+          "statcheck": 0.5,
+          "duplicate_rows": 0.3125,
+          "sonoluminescence": 0.6461
+        }
+      },
+      {
+        "generation": 7,
+        "ensemble_auc": 0.5117,
+        "no_sono_auc": 0.4117,
+        "sono_delta_auc": 0.1,
+        "sono_standalone_auc": 0.5692,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.5692,
+        "forger_evasion": 0.5229,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 0,
+          "benford_breaking": 2,
+          "copy_paste_jitter": 4,
+          "digit_preference": 2,
+          "sd_too_small": 1,
+          "grim_violating": 1,
+          "p_hacked_brittle": 37,
+          "llm_style_smooth": 1
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0281,
+          "sprite": 0.0281,
+          "benford_terminal": 0.0281,
+          "carlisle_variance": 0.17,
+          "statcheck": 0.3468,
+          "duplicate_rows": 0.0281,
+          "sonoluminescence": 0.3707
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5104,
+          "sprite": 0.5,
+          "benford_terminal": 0.4377,
+          "carlisle_variance": 0.4677,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.3906,
+          "sonoluminescence": 0.5692
+        }
+      },
+      {
+        "generation": 8,
+        "ensemble_auc": 0.4533,
+        "no_sono_auc": 0.2843,
+        "sono_delta_auc": 0.1691,
+        "sono_standalone_auc": 0.5922,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.5922,
+        "forger_evasion": 0.5051,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 0,
+          "benford_breaking": 1,
+          "copy_paste_jitter": 1,
+          "digit_preference": 1,
+          "sd_too_small": 1,
+          "grim_violating": 1,
+          "p_hacked_brittle": 42,
+          "llm_style_smooth": 1
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0357,
+          "sprite": 0.0357,
+          "benford_terminal": 0.0357,
+          "carlisle_variance": 0.0357,
+          "statcheck": 0.5057,
+          "duplicate_rows": 0.0357,
+          "sonoluminescence": 0.3156
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5104,
+          "sprite": 0.5,
+          "benford_terminal": 0.3806,
+          "carlisle_variance": 0.4345,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.3097,
+          "sonoluminescence": 0.5922
+        }
+      },
+      {
+        "generation": 9,
+        "ensemble_auc": 0.4798,
+        "no_sono_auc": 0.2118,
+        "sono_delta_auc": 0.268,
+        "sono_standalone_auc": 0.7224,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.7224,
+        "forger_evasion": 0.531,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 0,
+          "benford_breaking": 0,
+          "copy_paste_jitter": 1,
+          "digit_preference": 0,
+          "sd_too_small": 1,
+          "grim_violating": 1,
+          "p_hacked_brittle": 44,
+          "llm_style_smooth": 1
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0342,
+          "sprite": 0.0342,
+          "benford_terminal": 0.0342,
+          "carlisle_variance": 0.0342,
+          "statcheck": 0.4804,
+          "duplicate_rows": 0.0342,
+          "sonoluminescence": 0.3486
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5104,
+          "sprite": 0.5,
+          "benford_terminal": 0.3958,
+          "carlisle_variance": 0.3665,
+          "statcheck": 0.5,
+          "duplicate_rows": 0.2778,
+          "sonoluminescence": 0.7224
+        }
+      },
+      {
+        "generation": 10,
+        "ensemble_auc": 0.4073,
+        "no_sono_auc": 0.2578,
+        "sono_delta_auc": 0.1495,
+        "sono_standalone_auc": 0.5627,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.5627,
+        "forger_evasion": 0.5113,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 1,
+          "benford_breaking": 0,
+          "copy_paste_jitter": 0,
+          "digit_preference": 0,
+          "sd_too_small": 0,
+          "grim_violating": 1,
+          "p_hacked_brittle": 44,
+          "llm_style_smooth": 2
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0741,
+          "sprite": 0.0328,
+          "benford_terminal": 0.0328,
+          "carlisle_variance": 0.0328,
+          "statcheck": 0.4156,
+          "duplicate_rows": 0.0328,
+          "sonoluminescence": 0.379
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5104,
+          "sprite": 0.5,
+          "benford_terminal": 0.3969,
+          "carlisle_variance": 0.4577,
+          "statcheck": 0.5208,
+          "duplicate_rows": 0.265,
+          "sonoluminescence": 0.5627
+        }
+      },
+      {
+        "generation": 11,
+        "ensemble_auc": 0.4089,
+        "no_sono_auc": 0.2096,
+        "sono_delta_auc": 0.1992,
+        "sono_standalone_auc": 0.5616,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.5616,
+        "forger_evasion": 0.5093,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 1,
+          "benford_breaking": 1,
+          "copy_paste_jitter": 0,
+          "digit_preference": 0,
+          "sd_too_small": 0,
+          "grim_violating": 0,
+          "p_hacked_brittle": 45,
+          "llm_style_smooth": 1
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0363,
+          "sprite": 0.0335,
+          "benford_terminal": 0.0335,
+          "carlisle_variance": 0.0335,
+          "statcheck": 0.5171,
+          "duplicate_rows": 0.0335,
+          "sonoluminescence": 0.3128
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.4896,
+          "sprite": 0.5,
+          "benford_terminal": 0.3451,
+          "carlisle_variance": 0.4334,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.2808,
+          "sonoluminescence": 0.5616
+        }
+      },
+      {
+        "generation": 12,
+        "ensemble_auc": 0.4145,
+        "no_sono_auc": 0.235,
+        "sono_delta_auc": 0.1795,
+        "sono_standalone_auc": 0.625,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.625,
+        "forger_evasion": 0.5309,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 1,
+          "benford_breaking": 1,
+          "copy_paste_jitter": 1,
+          "digit_preference": 0,
+          "sd_too_small": 0,
+          "grim_violating": 0,
+          "p_hacked_brittle": 44,
+          "llm_style_smooth": 1
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0345,
+          "sprite": 0.0345,
+          "benford_terminal": 0.0345,
+          "carlisle_variance": 0.0345,
+          "statcheck": 0.5217,
+          "duplicate_rows": 0.0345,
+          "sonoluminescence": 0.3058
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5,
+          "sprite": 0.5,
+          "benford_terminal": 0.3492,
+          "carlisle_variance": 0.4062,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.299,
+          "sonoluminescence": 0.625
+        }
+      },
+      {
+        "generation": 13,
+        "ensemble_auc": 0.4232,
+        "no_sono_auc": 0.2886,
+        "sono_delta_auc": 0.1345,
+        "sono_standalone_auc": 0.6452,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.6452,
+        "forger_evasion": 0.5136,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 1,
+          "benford_breaking": 1,
+          "copy_paste_jitter": 2,
+          "digit_preference": 1,
+          "sd_too_small": 0,
+          "grim_violating": 0,
+          "p_hacked_brittle": 43,
+          "llm_style_smooth": 0
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0352,
+          "sprite": 0.0352,
+          "benford_terminal": 0.0352,
+          "carlisle_variance": 0.0352,
+          "statcheck": 0.527,
+          "duplicate_rows": 0.0352,
+          "sonoluminescence": 0.2971
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5,
+          "sprite": 0.5,
+          "benford_terminal": 0.3913,
+          "carlisle_variance": 0.447,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.3077,
+          "sonoluminescence": 0.6452
+        }
+      },
+      {
+        "generation": 14,
+        "ensemble_auc": 0.5195,
+        "no_sono_auc": 0.2869,
+        "sono_delta_auc": 0.2326,
+        "sono_standalone_auc": 0.6576,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.6576,
+        "forger_evasion": 0.4957,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 0,
+          "benford_breaking": 1,
+          "copy_paste_jitter": 1,
+          "digit_preference": 2,
+          "sd_too_small": 1,
+          "grim_violating": 0,
+          "p_hacked_brittle": 43,
+          "llm_style_smooth": 0
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0347,
+          "sprite": 0.0347,
+          "benford_terminal": 0.0347,
+          "carlisle_variance": 0.0347,
+          "statcheck": 0.5263,
+          "duplicate_rows": 0.0347,
+          "sonoluminescence": 0.2999
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5,
+          "sprite": 0.5,
+          "benford_terminal": 0.4004,
+          "carlisle_variance": 0.4497,
+          "statcheck": 0.5,
+          "duplicate_rows": 0.2882,
+          "sonoluminescence": 0.6576
+        }
+      },
+      {
+        "generation": 15,
+        "ensemble_auc": 0.4199,
+        "no_sono_auc": 0.227,
+        "sono_delta_auc": 0.1929,
+        "sono_standalone_auc": 0.5777,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.5777,
+        "forger_evasion": 0.5091,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 0,
+          "benford_breaking": 0,
+          "copy_paste_jitter": 1,
+          "digit_preference": 2,
+          "sd_too_small": 1,
+          "grim_violating": 1,
+          "p_hacked_brittle": 43,
+          "llm_style_smooth": 0
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0334,
+          "sprite": 0.0334,
+          "benford_terminal": 0.0334,
+          "carlisle_variance": 0.0334,
+          "statcheck": 0.4876,
+          "duplicate_rows": 0.0334,
+          "sonoluminescence": 0.3453
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5002,
+          "sprite": 0.5,
+          "benford_terminal": 0.3168,
+          "carlisle_variance": 0.4809,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.2839,
+          "sonoluminescence": 0.5777
+        }
+      },
+      {
+        "generation": 16,
+        "ensemble_auc": 0.3707,
+        "no_sono_auc": 0.248,
+        "sono_delta_auc": 0.1226,
+        "sono_standalone_auc": 0.5473,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.5473,
+        "forger_evasion": 0.523,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 0,
+          "benford_breaking": 0,
+          "copy_paste_jitter": 0,
+          "digit_preference": 1,
+          "sd_too_small": 2,
+          "grim_violating": 1,
+          "p_hacked_brittle": 44,
+          "llm_style_smooth": 0
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0347,
+          "sprite": 0.0347,
+          "benford_terminal": 0.0347,
+          "carlisle_variance": 0.0347,
+          "statcheck": 0.5338,
+          "duplicate_rows": 0.0347,
+          "sonoluminescence": 0.2929
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.4898,
+          "sprite": 0.5,
+          "benford_terminal": 0.3655,
+          "carlisle_variance": 0.4516,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.2752,
+          "sonoluminescence": 0.5473
+        }
+      },
+      {
+        "generation": 17,
+        "ensemble_auc": 0.3583,
+        "no_sono_auc": 0.1801,
+        "sono_delta_auc": 0.1782,
+        "sono_standalone_auc": 0.5749,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.5749,
+        "forger_evasion": 0.5216,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 0,
+          "benford_breaking": 0,
+          "copy_paste_jitter": 0,
+          "digit_preference": 0,
+          "sd_too_small": 1,
+          "grim_violating": 1,
+          "p_hacked_brittle": 45,
+          "llm_style_smooth": 1
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0345,
+          "sprite": 0.0345,
+          "benford_terminal": 0.0345,
+          "carlisle_variance": 0.0345,
+          "statcheck": 0.5317,
+          "duplicate_rows": 0.0345,
+          "sonoluminescence": 0.2956
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5002,
+          "sprite": 0.5,
+          "benford_terminal": 0.3346,
+          "carlisle_variance": 0.4596,
+          "statcheck": 0.5,
+          "duplicate_rows": 0.2687,
+          "sonoluminescence": 0.5749
+        }
+      },
+      {
+        "generation": 18,
+        "ensemble_auc": 0.4143,
+        "no_sono_auc": 0.2192,
+        "sono_delta_auc": 0.1951,
+        "sono_standalone_auc": 0.5972,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.5972,
+        "forger_evasion": 0.5092,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 1,
+          "benford_breaking": 0,
+          "copy_paste_jitter": 0,
+          "digit_preference": 0,
+          "sd_too_small": 0,
+          "grim_violating": 1,
+          "p_hacked_brittle": 43,
+          "llm_style_smooth": 3
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0353,
+          "sprite": 0.0353,
+          "benford_terminal": 0.0353,
+          "carlisle_variance": 0.0353,
+          "statcheck": 0.5374,
+          "duplicate_rows": 0.0353,
+          "sonoluminescence": 0.2858
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5104,
+          "sprite": 0.5,
+          "benford_terminal": 0.3229,
+          "carlisle_variance": 0.408,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.2765,
+          "sonoluminescence": 0.5972
+        }
+      },
+      {
+        "generation": 19,
+        "ensemble_auc": 0.3835,
+        "no_sono_auc": 0.2378,
+        "sono_delta_auc": 0.1456,
+        "sono_standalone_auc": 0.5388,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.5388,
+        "forger_evasion": 0.5111,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 1,
+          "benford_breaking": 1,
+          "copy_paste_jitter": 0,
+          "digit_preference": 0,
+          "sd_too_small": 0,
+          "grim_violating": 1,
+          "p_hacked_brittle": 44,
+          "llm_style_smooth": 1
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0344,
+          "sprite": 0.0344,
+          "benford_terminal": 0.0344,
+          "carlisle_variance": 0.0344,
+          "statcheck": 0.5454,
+          "duplicate_rows": 0.0344,
+          "sonoluminescence": 0.2825
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5104,
+          "sprite": 0.5104,
+          "benford_terminal": 0.3733,
+          "carlisle_variance": 0.4763,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.299,
+          "sonoluminescence": 0.5388
+        }
+      },
+      {
+        "generation": 20,
+        "ensemble_auc": 0.373,
+        "no_sono_auc": 0.2153,
+        "sono_delta_auc": 0.1578,
+        "sono_standalone_auc": 0.5911,
+        "best_single_detector": "sonoluminescence",
+        "best_single_auc": 0.5911,
+        "forger_evasion": 0.5077,
+        "dominant_species": "p_hacked_brittle",
+        "species_counts": {
+          "random_uniform": 1,
+          "benford_breaking": 1,
+          "copy_paste_jitter": 1,
+          "digit_preference": 0,
+          "sd_too_small": 0,
+          "grim_violating": 0,
+          "p_hacked_brittle": 44,
+          "llm_style_smooth": 1
+        },
+        "detector_weights": {
+          "grim_grimmer": 0.0348,
+          "sprite": 0.0348,
+          "benford_terminal": 0.0348,
+          "carlisle_variance": 0.0348,
+          "statcheck": 0.5513,
+          "duplicate_rows": 0.0348,
+          "sonoluminescence": 0.2748
+        },
+        "per_detector_auc": {
+          "grim_grimmer": 0.5,
+          "sprite": 0.5,
+          "benford_terminal": 0.3103,
+          "carlisle_variance": 0.4696,
+          "statcheck": 0.5104,
+          "duplicate_rows": 0.2843,
+          "sonoluminescence": 0.5911
+        }
+      }
+    ],
+    "ground_truth": {
+      "n_cases": 15,
+      "ground_truth_auc": 0.6574,
+      "cases": [
+        {
+          "name": "Data Colada #109 (Shu et al. 2012, retracted)",
+          "citation": "Shu et al. (2012) PNAS, retracted 2021; data via steveharoz/data_colada_109",
+          "ground_truth": "retracted/fabricated",
+          "meta_score": 0.615,
+          "max_detector": "benford_terminal",
+          "max_detector_score": 1.0,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 1.0,
+            "carlisle_variance": 0.0,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.063,
+            "sonoluminescence": 0.394
+          }
+        },
+        {
+          "name": "Carlisle trial: Saitoh 1993 (retracted)",
+          "citation": "Carlisle (2017) Anaesthesia; CRAN simdistr::example_trials",
+          "ground_truth": "retracted/fabricated",
+          "meta_score": 0.4231,
+          "max_detector": "carlisle_variance",
+          "max_detector_score": 0.1696,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.0,
+            "carlisle_variance": 0.17,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.0
+          }
+        },
+        {
+          "name": "Carlisle trial: Saitoh 1995A (retracted)",
+          "citation": "Carlisle (2017) Anaesthesia; CRAN simdistr::example_trials",
+          "ground_truth": "retracted/fabricated",
+          "meta_score": 0.4439,
+          "max_detector": "carlisle_variance",
+          "max_detector_score": 0.3813,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.0,
+            "carlisle_variance": 0.381,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.0
+          }
+        },
+        {
+          "name": "Carlisle trial: Saitoh 1995B (retracted)",
+          "citation": "Carlisle (2017) Anaesthesia; CRAN simdistr::example_trials",
+          "ground_truth": "retracted/fabricated",
+          "meta_score": 0.4482,
+          "max_detector": "carlisle_variance",
+          "max_detector_score": 0.4247,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.0,
+            "carlisle_variance": 0.425,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.0
+          }
+        },
+        {
+          "name": "Carlisle trial: Saitoh 1996 (retracted)",
+          "citation": "Carlisle (2017) Anaesthesia; CRAN simdistr::example_trials",
+          "ground_truth": "retracted/fabricated",
+          "meta_score": 0.4167,
+          "max_detector": "carlisle_variance",
+          "max_detector_score": 0.1038,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.0,
+            "carlisle_variance": 0.104,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.0
+          }
+        },
+        {
+          "name": "Carlisle trial: Saitoh 1997A (retracted)",
+          "citation": "Carlisle (2017) Anaesthesia; CRAN simdistr::example_trials",
+          "ground_truth": "retracted/fabricated",
+          "meta_score": 0.4131,
+          "max_detector": "carlisle_variance",
+          "max_detector_score": 0.067,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.0,
+            "carlisle_variance": 0.067,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.0
+          }
+        },
+        {
+          "name": "Carlisle trial: Saitoh 1997B (retracted)",
+          "citation": "Carlisle (2017) Anaesthesia; CRAN simdistr::example_trials",
+          "ground_truth": "retracted/fabricated",
+          "meta_score": 0.4066,
+          "max_detector": "grim_grimmer",
+          "max_detector_score": 0.0,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.0,
+            "carlisle_variance": 0.0,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.0
+          }
+        },
+        {
+          "name": "Carlisle trial: Saitoh 2013 (retracted)",
+          "citation": "Carlisle (2017) Anaesthesia; CRAN simdistr::example_trials",
+          "ground_truth": "retracted/fabricated",
+          "meta_score": 0.4421,
+          "max_detector": "carlisle_variance",
+          "max_detector_score": 0.3633,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.0,
+            "carlisle_variance": 0.363,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.0
+          }
+        },
+        {
+          "name": "Carlisle pooled: Saitoh 1993-2013 (7 retracted trials)",
+          "citation": "Carlisle (2017) Anaesthesia; CRAN simdistr::example_trials",
+          "ground_truth": "retracted/fabricated",
+          "meta_score": 0.4585,
+          "max_detector": "carlisle_variance",
+          "max_detector_score": 0.5294,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.0,
+            "carlisle_variance": 0.529,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.0
+          }
+        },
+        {
+          "name": "Palmer Penguins: Adelie (clean)",
+          "citation": "Gorman, Williams & Fraser (2014) PLOS ONE; via seaborn-data",
+          "ground_truth": "clean",
+          "meta_score": 0.4267,
+          "max_detector": "benford_terminal",
+          "max_detector_score": 0.1677,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.168,
+            "carlisle_variance": 0.0,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.014
+          }
+        },
+        {
+          "name": "Palmer Penguins: Chinstrap (clean)",
+          "citation": "Gorman, Williams & Fraser (2014) PLOS ONE; via seaborn-data",
+          "ground_truth": "clean",
+          "meta_score": 0.4252,
+          "max_detector": "sonoluminescence",
+          "max_detector_score": 0.0563,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.0,
+            "carlisle_variance": 0.0,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.056
+          }
+        },
+        {
+          "name": "Palmer Penguins: Gentoo (clean)",
+          "citation": "Gorman, Williams & Fraser (2014) PLOS ONE; via seaborn-data",
+          "ground_truth": "clean",
+          "meta_score": 0.4634,
+          "max_detector": "benford_terminal",
+          "max_detector_score": 0.1571,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.157,
+            "carlisle_variance": 0.0,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.152
+          }
+        },
+        {
+          "name": "Palmer Penguins: Randomized 3-arm trial #1 (clean)",
+          "citation": "Gorman, Williams & Fraser (2014) PLOS ONE (random 3-arm split)",
+          "ground_truth": "clean",
+          "meta_score": 0.4102,
+          "max_detector": "carlisle_variance",
+          "max_detector_score": 0.037,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.0,
+            "carlisle_variance": 0.037,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.0
+          }
+        },
+        {
+          "name": "Palmer Penguins: Randomized 3-arm trial #2 (clean)",
+          "citation": "Gorman, Williams & Fraser (2014) PLOS ONE (random 3-arm split)",
+          "ground_truth": "clean",
+          "meta_score": 0.4066,
+          "max_detector": "grim_grimmer",
+          "max_detector_score": 0.0,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.0,
+            "carlisle_variance": 0.0,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.0
+          }
+        },
+        {
+          "name": "Palmer Penguins: Randomized 3-arm trial #3 (clean)",
+          "citation": "Gorman, Williams & Fraser (2014) PLOS ONE (random 3-arm split)",
+          "ground_truth": "clean",
+          "meta_score": 0.4086,
+          "max_detector": "carlisle_variance",
+          "max_detector_score": 0.0209,
+          "detector_scores": {
+            "grim_grimmer": 0.0,
+            "sprite": 0.0,
+            "benford_terminal": 0.0,
+            "carlisle_variance": 0.021,
+            "statcheck": 0.0,
+            "duplicate_rows": 0.0,
+            "sonoluminescence": 0.0
+          }
+        }
+      ]
+    },
+    "sonoluminescence_showcase": {
+      "omegas": [
+        0.02,
+        0.052,
+        0.084,
+        0.116,
+        0.148,
+        0.18,
+        0.212,
+        0.244,
+        0.276,
+        0.308,
+        0.34,
+        0.372,
+        0.404,
+        0.436,
+        0.468,
+        0.5
+      ],
+      "clean_empirical": {
+        "spectral_flash": 0.0939,
+        "collapse_flash": 0.1266,
+        "collapse_omega": 0.052,
+        "fft_peak_ratio": 4.5,
+        "spec_entropy": 0.8728,
+        "early_flip_rate": 0.2812,
+        "base_p": 0.222046,
+        "wave_curve": [
+          0.6418,
+          0.566,
+          0.7047,
+          0.5409,
+          0.5267,
+          0.5697,
+          0.4471,
+          0.5828,
+          0.6037,
+          0.6335,
+          0.5387,
+          0.551,
+          0.4509,
+          0.6015,
+          0.4657,
+          0.4478
+        ],
+        "flip_curve": [
+          0.375,
+          0.125,
+          0.375,
+          0.25,
+          0.25,
+          0.375,
+          0.1875,
+          0.375,
+          0.3125,
+          0.375,
+          0.1875,
+          0.1875,
+          0.125,
+          0.375,
+          0.3125,
+          0.0625
+        ],
+        "fft_spectrum": [
+          0.6513,
+          0.2801,
+          0.2478,
+          0.0405,
+          0.0051,
+          0.1179,
+          0.0858,
+          0.2195,
+          0.3607,
+          1.0,
+          0.5634,
+          0.1053,
+          0.04,
+          0.1147,
+          0.2253,
+          0.3444
+        ]
+      },
+      "brittle_phacked": {
+        "spectral_flash": 0.0,
+        "collapse_flash": 0.5906,
+        "collapse_omega": 0.468,
+        "fft_peak_ratio": 2.59,
+        "spec_entropy": 0.9112,
+        "early_flip_rate": 0.4219,
+        "base_p": 0.053247,
+        "wave_curve": [
+          0.718,
+          0.4548,
+          0.7209,
+          0.5875,
+          0.7091,
+          0.8069,
+          0.6991,
+          0.6702,
+          0.8406,
+          0.7609,
+          0.6501,
+          0.7628,
+          0.4997,
+          0.8933,
+          0.6509,
+          0.6893
+        ],
+        "flip_curve": [
+          0.375,
+          0.5625,
+          0.3125,
+          0.4375,
+          0.4375,
+          0.4375,
+          0.4375,
+          0.375,
+          0.625,
+          0.4375,
+          0.5625,
+          0.375,
+          0.5,
+          0.625,
+          0.125,
+          0.375
+        ],
+        "fft_spectrum": [
+          0.5959,
+          0.7183,
+          1.0,
+          0.3859,
+          0.262,
+          0.1343,
+          0.0389,
+          0.1604,
+          0.1972,
+          0.0532,
+          0.4051,
+          0.3145,
+          0.6404,
+          0.5428,
+          0.7653
+        ]
+      },
+      "llm_smooth": {
+        "spectral_flash": 0.0,
+        "collapse_flash": 0.6125,
+        "collapse_omega": 0.5,
+        "fft_peak_ratio": 5.25,
+        "spec_entropy": 0.8357,
+        "early_flip_rate": 0.4375,
+        "base_p": 0.041604,
+        "wave_curve": [
+          0.8557,
+          0.7526,
+          1.0863,
+          0.4974,
+          0.7809,
+          0.8034,
+          0.6236,
+          0.6335,
+          0.5877,
+          0.6864,
+          1.0273,
+          0.6112,
+          0.7067,
+          0.6924,
+          0.8103,
+          0.7114
+        ],
+        "flip_curve": [
+          0.5625,
+          0.4375,
+          0.3125,
+          0.4375,
+          0.4375,
+          0.5625,
+          0.5625,
+          0.25,
+          0.5,
+          0.375,
+          0.6875,
+          0.5,
+          0.5,
+          0.5625,
+          0.3125,
+          0.6875
+        ],
+        "fft_spectrum": [
+          1.0,
+          0.2808,
+          0.1022,
+          0.1329,
+          0.0111,
+          0.2384,
+          0.5049,
+          0.5636,
+          0.1906,
+          0.4835,
+          0.0026,
+          0.0565,
+          0.0228,
+          0.246,
+          0.1825
+        ]
+      }
+    }
+  },
+  "senescence": {
+    "replication_senescence": {
+      "flora": {
+        "source": "FORRT FLORA (forrtproject/FReD-data, output/flora_filtered.csv)",
+        "total_records": 2853,
+        "valid_outcome_pairs": 2624,
+        "overall_successful_pct": 37.0,
+        "overall_failed_pct": 40.2,
+        "overall_mixed_pct": 22.7,
+        "survival_by_age": [
+          {
+            "age_band": "0-2 yr",
+            "n": 447,
+            "successful_pct": 46.8,
+            "mixed_pct": 21.9,
+            "failed_pct": 31.3
+          },
+          {
+            "age_band": "3-5 yr",
+            "n": 641,
+            "successful_pct": 38.2,
+            "mixed_pct": 20.3,
+            "failed_pct": 41.5
+          },
+          {
+            "age_band": "6-10 yr",
+            "n": 806,
+            "successful_pct": 37.3,
+            "mixed_pct": 19.1,
+            "failed_pct": 43.5
+          },
+          {
+            "age_band": "11-15 yr",
+            "n": 379,
+            "successful_pct": 26.4,
+            "mixed_pct": 27.2,
+            "failed_pct": 46.4
+          },
+          {
+            "age_band": "16-25 yr",
+            "n": 212,
+            "successful_pct": 30.7,
+            "mixed_pct": 31.6,
+            "failed_pct": 37.7
+          },
+          {
+            "age_band": "26+ yr",
+            "n": 139,
+            "successful_pct": 37.4,
+            "mixed_pct": 31.7,
+            "failed_pct": 30.9
+          }
+        ],
+        "survival_by_era": [
+          {
+            "era": "Pre-1990",
+            "n": 149,
+            "successful_pct": 43.6,
+            "failed_pct": 32.9
+          },
+          {
+            "era": "1990s",
+            "n": 179,
+            "successful_pct": 36.3,
+            "failed_pct": 31.8
+          },
+          {
+            "era": "2000s",
+            "n": 744,
+            "successful_pct": 33.3,
+            "failed_pct": 43.8
+          },
+          {
+            "era": "2010-14",
+            "n": 760,
+            "successful_pct": 33.3,
+            "failed_pct": 46.2
+          },
+          {
+            "era": "2015+",
+            "n": 792,
+            "successful_pct": 43.1,
+            "failed_pct": 34.5
+          }
+        ]
+      },
+      "rpp": {
+        "source": "Open Science Collaboration (2015) Science; CenterForOpenScience/rpp",
+        "n_effect_pairs": 87,
+        "mean_original_effect": 0.3327,
+        "mean_replication_effect": 0.1738,
+        "mean_shrinkage_pct": 47.8,
+        "weaker_in_replication_pct": 80.5,
+        "replicated_yes_pct": 34.5,
+        "sample_pairs": [
+          {
+            "title": "Tracing attention and the activation flow in spoken word planning using eye movements.",
+            "journal": "JEPLMC",
+            "orig_es": 0.354,
+            "rep_es": 0.02,
+            "ratio": 0.0565,
+            "replicated": false
+          },
+          {
+            "title": "Now you see it, now you don't: repetition blindness for nonwords",
+            "journal": "JEPLMC",
+            "orig_es": 0.374,
+            "rep_es": 0.051,
+            "ratio": 0.1364,
+            "replicated": false
+          },
+          {
+            "title": "Working memory costs of task switching.",
+            "journal": "JEPLMC",
+            "orig_es": 0.181,
+            "rep_es": 0.046,
+            "ratio": 0.2541,
+            "replicated": false
+          },
+          {
+            "title": "Accelerated relearning after retrieval-induced forgetting: The benefit of being forgotten.",
+            "journal": "JEPLMC",
+            "orig_es": 0.052,
+            "rep_es": 0.0,
+            "ratio": 0.0006,
+            "replicated": false
+          },
+          {
+            "title": "The intermixed-blocked effect in human perceptual learning is not the consequence of trial",
+            "journal": "JEPLMC",
+            "orig_es": 0.51,
+            "rep_es": 0.02,
+            "ratio": 0.0392,
+            "replicated": false
+          },
+          {
+            "title": "A single-system account of the relationship between priming, recognition, and fluency.",
+            "journal": "JEPLMC",
+            "orig_es": 0.724,
+            "rep_es": 0.424,
+            "ratio": 0.5856,
+            "replicated": true
+          },
+          {
+            "title": "Modeling distributions of immediate memory effects: No strategies needed?",
+            "journal": "JEPLMC",
+            "orig_es": 1.02,
+            "rep_es": 0.13,
+            "ratio": 0.1275,
+            "replicated": false
+          },
+          {
+            "title": "Stereotypes and retrieval-provoked illusory source recollections.",
+            "journal": "JEPLMC",
+            "orig_es": 0.32,
+            "rep_es": 0.012,
+            "ratio": 0.0375,
+            "replicated": false
+          },
+          {
+            "title": "Attractor dynamics and semantic neighborhood density: Processing is slowed by near neighbo",
+            "journal": "JEPLMC",
+            "orig_es": 0.452,
+            "rep_es": 0.218,
+            "ratio": 0.4823,
+            "replicated": true
+          },
+          {
+            "title": "When does between-sequence phonological similarity promote irrelevant sound disruption?",
+            "journal": "JEPLMC",
+            "orig_es": 0.52,
+            "rep_es": 0.014,
+            "ratio": 0.0269,
+            "replicated": false
+          },
+          {
+            "title": "Bidirectional associations in multiplication memory: Conditions of negative and positive t",
+            "journal": "JEPLMC",
+            "orig_es": 0.55,
+            "rep_es": 0.55,
+            "ratio": 1.0,
+            "replicated": true
+          },
+          {
+            "title": "The Stroop effect: Why proportion congruent has nothing to do with congruency and everythi",
+            "journal": "JEPLMC",
+            "orig_es": 0.198,
+            "rep_es": 0.255,
+            "ratio": 1.2879,
+            "replicated": true
+          }
+        ]
+      }
+    },
+    "zombie_citations": {
+      "source": "OpenAlex API (counts_by_year) + Crossref Retraction Watch CSV",
+      "eligible_retracted_papers": 90,
+      "total_pre_retraction_citations": 1378,
+      "total_post_retraction_citations": 1249,
+      "post_retraction_citation_share_pct": 47.5,
+      "papers_still_cited_after_retraction_pct": 95.6,
+      "zombie_half_life_years": 2.72,
+      "decay_fit_r2": 0.988,
+      "trajectory": [
+        {
+          "years_from_retraction": -4,
+          "mean_citations": 1.056,
+          "median_citations": 0.0,
+          "n_papers": 90
+        },
+        {
+          "years_from_retraction": -3,
+          "mean_citations": 1.567,
+          "median_citations": 0.0,
+          "n_papers": 90
+        },
+        {
+          "years_from_retraction": -2,
+          "mean_citations": 2.689,
+          "median_citations": 0.0,
+          "n_papers": 90
+        },
+        {
+          "years_from_retraction": -1,
+          "mean_citations": 3.533,
+          "median_citations": 1.0,
+          "n_papers": 90
+        },
+        {
+          "years_from_retraction": 0,
+          "mean_citations": 4.789,
+          "median_citations": 2.5,
+          "n_papers": 90,
+          "fitted_decay": 4.644
+        },
+        {
+          "years_from_retraction": 1,
+          "mean_citations": 3.456,
+          "median_citations": 2.0,
+          "n_papers": 90,
+          "fitted_decay": 3.601
+        },
+        {
+          "years_from_retraction": 2,
+          "mean_citations": 2.733,
+          "median_citations": 1.0,
+          "n_papers": 90,
+          "fitted_decay": 2.792
+        },
+        {
+          "years_from_retraction": 3,
+          "mean_citations": 2.044,
+          "median_citations": 1.0,
+          "n_papers": 90,
+          "fitted_decay": 2.164
+        },
+        {
+          "years_from_retraction": 4,
+          "mean_citations": 1.667,
+          "median_citations": 0.0,
+          "n_papers": 90,
+          "fitted_decay": 1.678
+        },
+        {
+          "years_from_retraction": 5,
+          "mean_citations": 1.333,
+          "median_citations": 0.0,
+          "n_papers": 90,
+          "fitted_decay": 1.301
+        },
+        {
+          "years_from_retraction": 6,
+          "mean_citations": 1.256,
+          "median_citations": 0.0,
+          "n_papers": 90,
+          "fitted_decay": 1.009
+        }
+      ],
+      "retraction_survival": {
+        "total_retractions_analyzed": 69621,
+        "curves": {
+          "All retractions": {
+            "n": 69621,
+            "median_years_to_retraction": 1.0,
+            "mean_years_to_retraction": 2.43,
+            "still_unretracted_pct": {
+              "0": 72.9,
+              "1": 45.5,
+              "2": 29.9,
+              "3": 21.3,
+              "5": 11.8,
+              "8": 5.8,
+              "10": 3.7,
+              "15": 1.2,
+              "20": 0.5
+            }
+          },
+          "Data / Image issues": {
+            "n": 25296,
+            "median_years_to_retraction": 2.0,
+            "mean_years_to_retraction": 3.6,
+            "still_unretracted_pct": {
+              "0": 93.5,
+              "1": 59.9,
+              "2": 42.7,
+              "3": 33.0,
+              "5": 20.4,
+              "8": 10.5,
+              "10": 7.0,
+              "15": 2.3,
+              "20": 0.9
+            }
+          },
+          "Plagiarism / Duplication": {
+            "n": 6641,
+            "median_years_to_retraction": 2.0,
+            "mean_years_to_retraction": 2.77,
+            "still_unretracted_pct": {
+              "0": 78.3,
+              "1": 56.3,
+              "2": 42.4,
+              "3": 29.9,
+              "5": 13.8,
+              "8": 5.5,
+              "10": 2.4,
+              "15": 0.7,
+              "20": 0.2
+            }
+          },
+          "Paper Mill / Fake Peer Review": {
+            "n": 19549,
+            "median_years_to_retraction": 2.0,
+            "mean_years_to_retraction": 2.01,
+            "still_unretracted_pct": {
+              "0": 93.0,
+              "1": 51.7,
+              "2": 24.8,
+              "3": 13.5,
+              "5": 4.6,
+              "8": 0.8,
+              "10": 0.3,
+              "15": 0.0,
+              "20": 0.0
+            }
+          }
+        }
+      }
+    },
+    "aging_clock_examples": [
+      {
+        "label": "Biomedical Implications of Heavy Metals Induced Imbalances in Red",
+        "doi": "10.1155/2014/640754",
+        "pub_year": 2014,
+        "category": "Retracted (2020; 211 post-retraction cites)",
+        "chronological_age": 13.0,
+        "biological_age": 61.8,
+        "age_acceleration": 48.8,
+        "stage": "Senescent / Zombie"
+      },
+      {
+        "label": "Odour receptors and neurons for DEET and new insect repellents",
+        "doi": "10.1038/nature12594",
+        "pub_year": 2013,
+        "category": "Retracted (2016; 73 post-retraction cites)",
+        "chronological_age": 14.0,
+        "biological_age": 59.6,
+        "age_acceleration": 45.6,
+        "stage": "Senescent / Zombie"
+      },
+      {
+        "label": "RETRACTED: Multiple Sclerosis: The Role of Cytokines in Pathogene",
+        "doi": "10.3390/ijms131013438",
+        "pub_year": 2012,
+        "category": "Retracted (2016; 56 post-retraction cites)",
+        "chronological_age": 15.0,
+        "biological_age": 59.8,
+        "age_acceleration": 44.8,
+        "stage": "Senescent / Zombie"
+      },
+      {
+        "label": "CRAVE & ARGE Brazilian translation (Frontiers Psych)",
+        "doi": "10.3389/fpsyg.2023.1106571",
+        "pub_year": 2023,
+        "category": "Retracted (2026; duplicated data rows)",
+        "chronological_age": 4.0,
+        "biological_age": 57.8,
+        "age_acceleration": 53.8,
+        "stage": "Senescent / Zombie"
+      },
+      {
+        "label": "Automatization in second language acquisition: What does the coef",
+        "doi": "10.1017/s0142716409990014",
+        "pub_year": 2009,
+        "category": "Failed replication (FORRT FLORA)",
+        "chronological_age": 18.0,
+        "biological_age": 41.7,
+        "age_acceleration": 23.7,
+        "stage": "Accelerated Aging (Fragile)"
+      },
+      {
+        "label": "Common genetic variants related to genomic integrity and risk of ",
+        "doi": "10.1093/carcin/bgr100",
+        "pub_year": 2011,
+        "category": "Failed replication (FORRT FLORA)",
+        "chronological_age": 16.0,
+        "biological_age": 39.7,
+        "age_acceleration": 23.7,
+        "stage": "Accelerated Aging (Fragile)"
+      },
+      {
+        "label": "Evaluation of a Classroom Exercise on Social Distance and Discrim",
+        "doi": "10.20429/ijsotl.2013.070218",
+        "pub_year": 2013,
+        "category": "Failed replication (FORRT FLORA)",
+        "chronological_age": 14.0,
+        "biological_age": 37.7,
+        "age_acceleration": 23.7,
+        "stage": "Accelerated Aging (Fragile)"
+      },
+      {
+        "label": "Comprehensive follow-up of the first genome-wide association stud",
+        "doi": "10.1093/hmg/ddp542",
+        "pub_year": 2009,
+        "category": "Replicated (FORRT FLORA)",
+        "chronological_age": 18.0,
+        "biological_age": 15.7,
+        "age_acceleration": -2.3,
+        "stage": "Youthful / Replicated"
+      },
+      {
+        "label": "Novel subgroups of adult-onset diabetes and their association wit",
+        "doi": "10.1016/s2213-8587(18)30051-2",
+        "pub_year": 2018,
+        "category": "Replicated (FORRT FLORA)",
+        "chronological_age": 9.0,
+        "biological_age": 6.7,
+        "age_acceleration": -2.3,
+        "stage": "Youthful / Replicated"
+      },
+      {
+        "label": "Does darkness lead to happiness? Masked suffix priming effects",
+        "doi": "10.1080/01690960802164242",
+        "pub_year": 2008,
+        "category": "Replicated (FORRT FLORA)",
+        "chronological_age": 19.0,
+        "biological_age": 16.7,
+        "age_acceleration": -2.3,
+        "stage": "Youthful / Replicated"
+      }
+    ]
+  }
+}

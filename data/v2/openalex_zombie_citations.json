@@ -1,0 +1,4157 @@
+{
+  "source": "OpenAlex API + Crossref Retraction Watch CSV",
+  "seed": 42,
+  "count": 142,
+  "records": [
+    {
+      "doi": "10.1155/2014/640754",
+      "title": "Biomedical Implications of Heavy Metals Induced Imbalances in Redox Systems",
+      "pub_year": 2014,
+      "ret_year": 2020,
+      "reason": "Euphemisms for Plagiarism;Plagiarism of Text;",
+      "cited_by_count": 473,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 15
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 31
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 29
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 66
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 59
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 54
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 48
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 50
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 51
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 33
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 25
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/nature12594",
+      "title": "Odour receptors and neurons for DEET and new insect repellents",
+      "pub_year": 2013,
+      "ret_year": 2016,
+      "reason": "Duplication of/in Image;Error in Data;Results Not Reproducible;Unreliable Image;",
+      "cited_by_count": 154,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 9
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 9
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 9
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 16
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 24
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 25
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 30
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0101457",
+      "title": "Decreased miR-204 in H. pylori-Associated Gastric Cancer Promotes Cancer Cell Proliferation and Invasion by Targeting SOX4",
+      "pub_year": 2014,
+      "ret_year": 2020,
+      "reason": "Duplication of/in Image;Error in Image;Lack of IRB/IACUC Approval and/or Compliance;",
+      "cited_by_count": 69,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 14
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 15
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 6
+        }
+      ]
+    },
+    {
+      "doi": "10.1177/0956797612464380",
+      "title": "RETRACTED: A Common Discrete Resource for Visual Working Memory and Visual Search",
+      "pub_year": 2013,
+      "ret_year": 2015,
+      "reason": "Falsification/Fabrication of Data;Investigation by Company/Institution;Investigation by ORI;",
+      "cited_by_count": 60,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2020,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 17
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 23
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 6
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/bio.2771",
+      "title": "Retracted: Structural characterization and optical properties of Ca2MgSi2O7:Eu2+,Dy3+ phosphor by solid\u2010state reaction method",
+      "pub_year": 2014,
+      "ret_year": 2020,
+      "reason": "Duplication of/in Article;",
+      "cited_by_count": 50,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 12
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/14651858.cd010359.pub2",
+      "title": "Transcendental meditation for the primary prevention of cardiovascular disease",
+      "pub_year": 2014,
+      "ret_year": 2017,
+      "reason": "Withdrawn as Out of Date;",
+      "cited_by_count": 43,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 10
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 4
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/scisignal.aad5582",
+      "title": "The transcription factor FOXF1 promotes prostate cancer by stimulating the mitogen-activated protein kinase ERK5",
+      "pub_year": 2016,
+      "ret_year": 2018,
+      "reason": "Falsification/Fabrication of Data;Investigation by Company/Institution;Upgrade/Update of Prior Notice(s);",
+      "cited_by_count": 43,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 9
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/jcb.28409",
+      "title": "Retracted: Downregulation of lncRNA TUG1 contributes to the development of sepsis\u2010associated acute kidney injury via regulating miR\u2010142\u20103p/sirtuin 1 axis and modulating NF\u2010\u03baB pathway",
+      "pub_year": 2019,
+      "ret_year": 2020,
+      "reason": "Concerns/Issues about Data;Investigation by Third Party;Paper Mill;Unreliable Results and/or Conclusions;",
+      "cited_by_count": 39,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 14
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 17
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 6
+        }
+      ]
+    },
+    {
+      "doi": "10.1177/1010428317695526",
+      "title": "Retracted - miR-423-5p knockdown enhances the sensitivity of glioma stem cells to apigenin through the mitochondrial pathway",
+      "pub_year": 2017,
+      "ret_year": 2018,
+      "reason": "Contamination of Cell Lines/Tissues;Error in Analyses;Error in Results and/or Conclusions;",
+      "cited_by_count": 32,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1111/jora.12153",
+      "title": "Retracted: Multilevel Predictors of Math Classroom Climate: A Comparison Study of Student and Teacher Perceptions",
+      "pub_year": 2014,
+      "ret_year": 2016,
+      "reason": "Error in Data;Unreliable Data;",
+      "cited_by_count": 31,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/21691401.2019.1632870",
+      "title": "RETRACTED ARTICLE: Shikonin inhibits proliferation, migration, invasion and promotes apoptosis in NCI-N87 cells via inhibition of PI3K/AKT signal pathway",
+      "pub_year": 2019,
+      "ret_year": 2020,
+      "reason": "Paper Mill;Results Not Reproducible;Upgrade/Update of Prior Notice(s);",
+      "cited_by_count": 27,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0039684",
+      "title": "Concomitant Targeting of EGF Receptor, TGF-beta and Src Points to a Novel Therapeutic Approach in Pancreatic Cancer",
+      "pub_year": 2012,
+      "ret_year": 2020,
+      "reason": "Concerns/Issues about Data;Duplication of/in Article;Original Data and/or Images not Provided and/or not Available;",
+      "cited_by_count": 28,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 6
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/10803548.2017.1419654",
+      "title": "RETRACTED ARTICLE: An extension of the fuzzy improved risk graph and fuzzy analytical hierarchy process for determination of chemical complex safety integrity levels",
+      "pub_year": 2018,
+      "ret_year": 2019,
+      "reason": "Duplication of/in Article;Euphemisms for Duplication;",
+      "cited_by_count": 24,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 9
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 11
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s00521-011-0751-y",
+      "title": "RETRACTED ARTICLE: ANFIS-based prediction of the compressive strength of geopolymers with seeded fly ash and rice husk\u2013bark ash",
+      "pub_year": 2011,
+      "ret_year": 2020,
+      "reason": "Concerns/Issues about Authorship/Affiliation;Duplication of/in Article;False/Forged Authorship;",
+      "cited_by_count": 20,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1159/000477118",
+      "title": "Immunoregulatory Role of MicroRNA-21 in Macrophages in Response to Bacillus Calmette-Guerin Infection Involves Modulation of the TLR4/MyD88 Signaling Pathway",
+      "pub_year": 2017,
+      "ret_year": 2020,
+      "reason": "Concerns/Issues about Image;Date of Article and/or Notice Unknown;Investigation by Third Party;Original Data and/or Images not Provided and/or not Available;Paper Mill;",
+      "cited_by_count": 19,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 4
+        }
+      ]
+    },
+    {
+      "doi": "10.1088/1742-6596/1114/1/012100",
+      "title": "Comparison of AHP-TOPSIS Hybrid Methods, WP and SAW for Multi-Attribute Decision-Making to Select The Best Electrical Expert",
+      "pub_year": 2018,
+      "ret_year": 2018,
+      "reason": "Error by Journal/Publisher;",
+      "cited_by_count": 19,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1111/dgd.12088",
+      "title": "Retracted: Evolution and development of the homocercal caudal fin in teleosts",
+      "pub_year": 2013,
+      "ret_year": 2017,
+      "reason": "Euphemisms for Plagiarism;Plagiarism of Text;",
+      "cited_by_count": 15,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0046769",
+      "title": "Investigation of FGFR2-IIIC Signaling via FGF-2 Ligand for Advancing GCT Stromal Cell Differentiation",
+      "pub_year": 2012,
+      "ret_year": 2019,
+      "reason": "Duplication of/in Image;Error in Image;",
+      "cited_by_count": 15,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 5
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.amc.2014.01.079",
+      "title": "RETRACTED: The general (vector) solutions of such linear (coupled) matrix fractional differential equations by using Kronecker structures",
+      "pub_year": 2014,
+      "ret_year": 2019,
+      "reason": "Error in Analyses;Error in Results and/or Conclusions;",
+      "cited_by_count": 13,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.ajic.2013.05.023",
+      "title": "Retraction notice to: Comparison of Central Line-Associated Bloodstream Infection Rates when Changing to a Zero Fluid Displacement Intravenous Needleless Connector in Acute Care Settings. Am J Infect Control. 2014;42:200\u2013202.",
+      "pub_year": 2013,
+      "ret_year": 2016,
+      "reason": "Error in Data;Error in Methods;Investigation by Company/Institution;",
+      "cited_by_count": 13,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.conbuildmat.2014.06.077",
+      "title": "RETRACTED: The biocorrosion of city sewer collector impregnated special polymer sulfur binder \u2013 Polymerized sulfur applied as the industrial waste material",
+      "pub_year": 2014,
+      "ret_year": 2016,
+      "reason": "Breach of Policy by Author;Compromised Peer Review;Investigation by Company/Institution;Investigation by Journal/Publisher;Legal Reasons and/or Threats;Objections by Author(s);",
+      "cited_by_count": 12,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2017,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/jcp.25157",
+      "title": "Protein Kinase C Is Involved in the Induction of ATP-Binding Cassette Transporter A1 Expression by Liver X Receptor/Retinoid X Receptor Agonist in Human Macrophages: PKC in LXR/RXR actions",
+      "pub_year": 2015,
+      "ret_year": 2015,
+      "reason": "Error by Journal/Publisher;Retract and Replace;Removed;",
+      "cited_by_count": 11,
+      "is_retracted_openalex": false,
+      "counts_by_year": [
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s10661-008-0482-4",
+      "title": "RETRACTED ARTICLE: Numerical simulation on pollutant dispersion from vehicle exhaust in street configurations",
+      "pub_year": 2008,
+      "ret_year": 2016,
+      "reason": "Complaints about Author;Duplication of/in Article;Lack of Approval from Author;Plagiarism of/in Article;",
+      "cited_by_count": 12,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1289/ehp.1003339",
+      "title": "Retracted: The Role of the Extracellular Matrix Protein Mindin in Airway Response to Environmental Airways Injury",
+      "pub_year": 2011,
+      "ret_year": 2016,
+      "reason": "Concerns/Issues about Data;Results Not Reproducible;",
+      "cited_by_count": 9,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 4
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.ijhydene.2016.07.273",
+      "title": "RETRACTED: A new perspective on hydrogen plasma equilibrium calculation along with the MHD potential energy",
+      "pub_year": 2016,
+      "ret_year": 2018,
+      "reason": "Concerns/Issues about Authorship/Affiliation;Compromised Peer Review;Investigation by Journal/Publisher;",
+      "cited_by_count": 7,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 5
+        }
+      ]
+    },
+    {
+      "doi": "10.3851/imp3115",
+      "title": "Activity of Ergoferon against lethal influenza A (H3N2) virus infection in mice",
+      "pub_year": 2016,
+      "ret_year": 2018,
+      "reason": "Concerns/Issues about Data;Error in Text;",
+      "cited_by_count": 7,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1111/dgd.12123",
+      "title": "Retracted: Effectiveness of cationic liposome\u2010mediated local delivery of myostatin\u2010targeting small interfering RNA in vivo",
+      "pub_year": 2014,
+      "ret_year": 2019,
+      "reason": "Error in Data;Error in Image;",
+      "cited_by_count": 6,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s12639-017-0953-z",
+      "title": "RETRACTED ARTICLE: Therapeutic management of trypanosomosis with ophthalmic involvement in a dog",
+      "pub_year": 2017,
+      "ret_year": 2018,
+      "reason": "Duplication of/in Article;",
+      "cited_by_count": 6,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.neulet.2018.07.040",
+      "title": "RETRACTED: The cingulate island sign in patients with dementia with Lewy bodies or Alzheimer's disease: A direct comparison between 18F-FDG PET and 123I-IMP SPECT",
+      "pub_year": 2018,
+      "ret_year": 2018,
+      "reason": "Error in Analyses;Error in Results and/or Conclusions;",
+      "cited_by_count": 6,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1155/2012/530765",
+      "title": "Quadrupole Excitation in Tunnel Splitting Oscillation in Nanoparticle",
+      "pub_year": 2012,
+      "ret_year": 2015,
+      "reason": "Euphemisms for Plagiarism;Plagiarism of Text;Taken from Dissertation/Thesis;",
+      "cited_by_count": 4,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s00520-016-3522-6",
+      "title": "RETRACTED ARTICLE: Bismuth adjuvant ameliorates adverse effects of high-dose chemotherapy in patients with multiple myeloma and malignant lymphoma undergoing autologous stem cell transplantation: a randomised, double-blind, prospective pilot study",
+      "pub_year": 2016,
+      "ret_year": 2020,
+      "reason": "Concerns/Issues about Data;Results Not Reproducible;Unreliable Data;",
+      "cited_by_count": 4,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s13277-014-2120-9",
+      "title": "RETRACTED ARTICLE: Interference of Mucin 1 inhibits the growth of liver cancer cells by inducing mitochondria-mediated and death receptor-mediated cell apoptosis",
+      "pub_year": 2014,
+      "ret_year": 2015,
+      "reason": "Error in Data;Unreliable Results and/or Conclusions;",
+      "cited_by_count": 3,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1063/1.4940383",
+      "title": "Manipulating fluorescence color and intensity with regular metal nanoparticle-based composite materials",
+      "pub_year": 2016,
+      "ret_year": 2016,
+      "reason": "Concerns/Issues about Authorship/Affiliation;Concerns/Issues about Referencing/Attributions;Euphemisms for Plagiarism;Lack of Approval from Third Party;Legal Reasons and/or Threats;Plagiarism of Data;Plagiarism of Text;",
+      "cited_by_count": 3,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.2174/1874070701509010185",
+      "title": "The Synthesis and Applied Research of Modified Quaternary Ammonium Salt and Tea Saponin",
+      "pub_year": 2015,
+      "ret_year": 2017,
+      "reason": "Compromised Peer Review;",
+      "cited_by_count": 2,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1088/2058-9565/ab9ba6",
+      "title": "Phase-tunable quantum router",
+      "pub_year": 2020,
+      "ret_year": 2020,
+      "reason": "Euphemisms for Plagiarism;Plagiarism of/in Article;",
+      "cited_by_count": 3,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.4236/ojapps.2017.79033",
+      "title": "RETRACTED: Resilience Enhancing Characteristics of Land Eviction-Displaced Communities in Uganda\u2019s Oil Exploration Areas",
+      "pub_year": 2017,
+      "ret_year": 2018,
+      "reason": "Error in Analyses;Error in Data;Error in Results and/or Conclusions;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s00705-018-4059-4",
+      "title": "RETRACTED ARTICLE: Albinism and mosaicism in Apocynum venetum associated with viral infections in China",
+      "pub_year": 2018,
+      "ret_year": 2019,
+      "reason": "Contamination of Materials;Error in Methods;Error in Results and/or Conclusions;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1556/2060.106.2019.23",
+      "title": "The effects of sericin in recovering spermatogenesis and sexual hormone levels in diabetic rats",
+      "pub_year": 2019,
+      "ret_year": 2019,
+      "reason": "Lack of Approval from Author;Misconduct by Author;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.2147/ott.s206775",
+      "title": "FOXN4 Inhibits Breast Cancer Progression By Direct Activation Of P53",
+      "pub_year": 2020,
+      "ret_year": 2020,
+      "reason": "Concerns/Issues about Data;Duplication of/in Article;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.micpro.2020.103494",
+      "title": "WITHDRAWN: Upgrade of service industry structure based on FPGA and machine learning",
+      "pub_year": 2020,
+      "ret_year": 2020,
+      "reason": "Concerns/Issues about Article;Concerns/Issues about Peer Review;Date of Article and/or Notice Unknown;Error by Journal/Publisher;Euphemisms for Plagiarism;Investigation by Journal/Publisher;Plagiarism of/in Article;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1177/0267659114547943",
+      "title": "Retraction notice",
+      "pub_year": 2014,
+      "ret_year": 2015,
+      "reason": "Concerns/Issues about Authorship/Affiliation;Compromised Peer Review;Investigation by Journal/Publisher;Misconduct by Author;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1016/j.annemergmed.2015.07.438",
+      "title": "RETRACTED: The Virtual Cutting Edge: Adolescent Self-injury and YouTube",
+      "pub_year": 2015,
+      "ret_year": 2017,
+      "reason": "Euphemisms for Plagiarism;Plagiarism of Data;Plagiarism of Text;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1007/978-81-322-2506-5_133-1",
+      "title": "RETRACTED CHAPTER: Unilateral Acute Idiopathic Maculopathy (UAIM)",
+      "pub_year": 2016,
+      "ret_year": 2016,
+      "reason": "Date of Article and/or Notice Unknown;Notice - Lack of;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1080/00927872.2017.1302457",
+      "title": "On weak finiteness for group rings",
+      "pub_year": 2017,
+      "ret_year": 2017,
+      "reason": "Concerns/Issues about Results and/or Conclusions;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.4028/www.scientific.net/kem.739.235",
+      "title": "RETRACTED: Hydrodynamic Simulation of an Orbital Shaking Test for the Degradation Assessment of Blood-Contact Biomedical Coatings",
+      "pub_year": 2017,
+      "ret_year": 2017,
+      "reason": "Date of Article and/or Notice Unknown;Duplication of/in Article;Misconduct by Author;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.25005/2074-0581-2017-19-1-12-16",
+      "title": "DIFFERENTIATED APPROACH TO THE THERAPY OF DYSMENORRHEA IN TEENAGE GIRLS",
+      "pub_year": 2017,
+      "ret_year": 2018,
+      "reason": "Duplication of/in Article;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1016/j.ptsp.2020.04.018",
+      "title": "WITHDRAWN: Comparison of isokinetic ankle force and plyometric tests in professional handball athletes",
+      "pub_year": 2020,
+      "ret_year": 2020,
+      "reason": "Date of Article and/or Notice Unknown;Duplication of Content through Error by Journal/Publisher;Removed;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1093/biolre/ioy104",
+      "title": "[WITHDRAWN AS DUPLICATE] A historical perspective on some \u201cnew\u201d discoveries on spermatogenesis from the laboratory of Enrico Sertoli in 1878",
+      "pub_year": 2018,
+      "ret_year": 2018,
+      "reason": "Duplication of Content through Error by Journal/Publisher;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1016/j.xphs.2016.02.025",
+      "title": "RETRACTED: pH-Responsive Polymer Conjugate of Pirarubicin With Styrene Maleic Acid Copolymer as a Potential Therapeutic for Ovarian Cancer",
+      "pub_year": 2016,
+      "ret_year": 2016,
+      "reason": "Concerns/Issues about Authorship/Affiliation;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.3390/ijms131013438",
+      "title": "RETRACTED: Multiple Sclerosis: The Role of Cytokines in Pathogenesis and in Therapies",
+      "pub_year": 2012,
+      "ret_year": 2016,
+      "reason": "Euphemisms for Plagiarism;Plagiarism of Text;",
+      "cited_by_count": 96,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 9
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 17
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 13
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1109/iceteeses.2016.7581373",
+      "title": "Notice of Violation of IEEE Publication Principles: Short-term load forecasting methods: A review",
+      "pub_year": 2016,
+      "ret_year": 2016,
+      "reason": "Concerns/Issues about Referencing/Attributions;Date of Article and/or Notice Unknown;Euphemisms for Plagiarism;Investigation by Journal/Publisher;Plagiarism of Text;",
+      "cited_by_count": 86,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 10
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 13
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 15
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 18
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 10
+        }
+      ]
+    },
+    {
+      "doi": "10.1097/tp.0b013e3181c690fa",
+      "title": "Immune Cell Functional Assay in Monitoring of Adult Liver Transplantation Recipients With Infection",
+      "pub_year": 2010,
+      "ret_year": 2019,
+      "reason": "Ethical Violations by Author;Informed/Patient Consent - None/Withdrawn;Investigation by Company/Institution;Lack of IRB/IACUC Approval and/or Compliance;Removed;",
+      "cited_by_count": 60,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 13
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 8
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/science.aaa7516",
+      "title": "RETRACTED: The protein LEM promotes CD8 + T cell immunity through effects on mitochondrial respiration",
+      "pub_year": 2015,
+      "ret_year": 2016,
+      "reason": "Concerns/Issues about Image;Investigation by Company/Institution;Manipulation of Images;Misconduct by Author;",
+      "cited_by_count": 52,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 20
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 9
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/srep32773",
+      "title": "Circulating plant miRNAs can regulate human gene expression in vitro",
+      "pub_year": 2016,
+      "ret_year": 2017,
+      "reason": "Error in Data;",
+      "cited_by_count": 43,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 9
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 9
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/jcp.24069",
+      "title": "Targeting HMGB1 inhibits ovarian cancer growth and metastasis by lentivirus\u2010mediated RNA interference",
+      "pub_year": 2012,
+      "ret_year": 2015,
+      "reason": "Duplication of/in Article;Lack of Approval from Author;",
+      "cited_by_count": 35,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1088/1361-6498/37/1/1",
+      "title": "Individual external dose monitoring of all citizens of Date City by passive dosimeter 5 to 51 months after the Fukushima NPP accident (series): 1. Comparison of individual dose with ambient dose rate monitored by aircraft surveys",
+      "pub_year": 2016,
+      "ret_year": 2020,
+      "reason": "Concerns/Issues about Data;Error by Third Party;Error in Data;Investigation by Company/Institution;Investigation by Journal/Publisher;Lack of Approval from Third Party;Upgrade/Update of Prior Notice(s);",
+      "cited_by_count": 33,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 13
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.3109/02699052.2016.1162060",
+      "title": "RETRACTED: Accepted Abstracts from the International Brain Injury Association\u2019s Eleventh World Congress on Brain Injury",
+      "pub_year": 2016,
+      "ret_year": 2016,
+      "reason": "Notice - Limited or No Information;",
+      "cited_by_count": 33,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 6
+        }
+      ]
+    },
+    {
+      "doi": "10.4049/jimmunol.178.2.720",
+      "title": "Guanosine Inhibits CD40 Receptor Expression and Function Induced by Cytokines and \u03b2 Amyloid in Mouse Microglia Cells",
+      "pub_year": 2007,
+      "ret_year": 2015,
+      "reason": "Investigation by Journal/Publisher;Manipulation of Images;",
+      "cited_by_count": 40,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2021,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 6
+        }
+      ]
+    },
+    {
+      "doi": "10.1194/jlr.m055566",
+      "title": "12/15-Lipoxygenase-dependent ROS production is required for diet-induced endothelial barrier dysfunction",
+      "pub_year": 2015,
+      "ret_year": 2019,
+      "reason": "Duplication of/in Image;",
+      "cited_by_count": 25,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1152/ajpregu.00303.2012",
+      "title": "Phylogenetic, expression, and functional analyses of anoctamin homologs in Caenorhabditis elegans",
+      "pub_year": 2013,
+      "ret_year": 2015,
+      "reason": "Falsification/Fabrication of Data;Falsification/Fabrication of Image;Investigation by Company/Institution;Misconduct - Official Investigation(s) and/or Finding(s);Misconduct by Author;",
+      "cited_by_count": 25,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 4
+        }
+      ]
+    },
+    {
+      "doi": "10.1109/iccct2.2019.8824945",
+      "title": "Notice of Violation of IEEE Publication Principles: AQUACHAIN -Water Supply-Chain management using Distributed Ledger Technology",
+      "pub_year": 2019,
+      "ret_year": 2019,
+      "reason": "Concerns/Issues about Referencing/Attributions;Date of Article and/or Notice Unknown;Euphemisms for Plagiarism;Investigation by Journal/Publisher;Plagiarism of/in Article;",
+      "cited_by_count": 20,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 4
+        }
+      ]
+    },
+    {
+      "doi": "10.1021/ma502236m",
+      "title": "Molecular Mechanisms for Conformational and Rheological Responses of Entangled Polymer Melts to Startup Shear",
+      "pub_year": 2015,
+      "ret_year": 2017,
+      "reason": "Doing the Right Thing;Error in Methods;",
+      "cited_by_count": 19,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 9
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/01443410.2015.1044944",
+      "title": "RETRACTED ARTICLE: The moderating role of resilience in the relationship between academic burnout and the perception of psychological health in nursing students",
+      "pub_year": 2015,
+      "ret_year": 2017,
+      "reason": "Error by Journal/Publisher;",
+      "cited_by_count": 18,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.26355/eurrev_201811_16251",
+      "title": "Long non-coding RNA PVT1 functions as an oncogene in ovarian cancer via upregulating SOX2.",
+      "pub_year": 2018,
+      "ret_year": 2020,
+      "reason": "Author Unresponsive;Concerns/Issues about Data;Concerns/Issues about Image;Investigation by Journal/Publisher;Investigation by Third Party;Original Data and/or Images not Provided and/or not Available;Paper Mill;",
+      "cited_by_count": 16,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.commatsci.2012.03.032",
+      "title": "RETRACTED: Buckling behavior of the multiple delaminated composite plates under shear and axial compression",
+      "pub_year": 2012,
+      "ret_year": 2015,
+      "reason": "Duplication of Text;",
+      "cited_by_count": 15,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2018,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 5
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/anie.201400623",
+      "title": "Direct Allylation of In Situ Generated Aldehyde Acyl Anions by Synergistic NHC and Palladium Catalysis",
+      "pub_year": 2014,
+      "ret_year": 2015,
+      "reason": "Error in Analyses;Error in Data;Upgrade/Update of Prior Notice(s);",
+      "cited_by_count": 15,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s13277-014-2488-6",
+      "title": "Lgr5-positive cells are cancer stem cells in skin squamous cell carcinoma",
+      "pub_year": 2014,
+      "ret_year": 2017,
+      "reason": "Compromised Peer Review;Investigation by Journal/Publisher;",
+      "cited_by_count": 14,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1186/s40001-015-0113-9",
+      "title": "RETRACTED ARTICLE: Meta-analysis of the associations between TNF-\u03b1 or IL-6 gene polymorphisms and susceptibility to lung cancer",
+      "pub_year": 2015,
+      "ret_year": 2016,
+      "reason": "Author Unresponsive;Concerns/Issues about Authorship/Affiliation;Concerns/Issues about Third Party Involvement;Compromised Peer Review;Investigation by Company/Institution;",
+      "cited_by_count": 11,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0171271",
+      "title": "The effects of residual platelets in plasma on plasminogen activator inhibitor-1 and plasminogen activator inhibitor-1-related assays",
+      "pub_year": 2017,
+      "ret_year": 2018,
+      "reason": "Concerns/Issues about Data;Error in Methods;Error in Results and/or Conclusions;Error in Text;",
+      "cited_by_count": 11,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.jenvman.2017.04.055",
+      "title": "RETRACTED: Experimental and numerical study for seawater intrusion remediation in heterogeneous coastal aquifer",
+      "pub_year": 2017,
+      "ret_year": 2018,
+      "reason": "Concerns/Issues about Authorship/Affiliation;Falsification/Fabrication of Data;Investigation by Journal/Publisher;Lack of Approval from Author;Unreliable Results and/or Conclusions;",
+      "cited_by_count": 11,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/tox.22493",
+      "title": "Retracted: Pulmonary fibrosis of mice and its molecular mechanism following chronic inhaled exposure to TiO 2 nanoparticles",
+      "pub_year": 2017,
+      "ret_year": 2018,
+      "reason": "Notice - Limited or No Information;",
+      "cited_by_count": 8,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s00167-014-3457-8",
+      "title": "RETRACTED ARTICLE: Comparison of double\u2010bundle anterior cruciate ligament reconstruction with and without autologous conditioned serum application",
+      "pub_year": 2014,
+      "ret_year": 2016,
+      "reason": "Conflict of Interest;Date of Article and/or Notice Unknown;Error in Methods;",
+      "cited_by_count": 5,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1213/ane.0b013e3181f1bd55",
+      "title": "The Effects of Carvedilol Administration on Cardiopulmonary Resuscitation in a Rat Model of Cardiac Arrest Induced by Airway Obstruction [RETRACTED]",
+      "pub_year": 2010,
+      "ret_year": 2016,
+      "reason": "Duplication of Data;Unreliable Results and/or Conclusions;",
+      "cited_by_count": 5,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/15592324.2015.1052925",
+      "title": "Divergences in hormonal and enzymatic antioxidant responses of two Chicory ecotypes to salt stress",
+      "pub_year": 2015,
+      "ret_year": 2015,
+      "reason": "Nonpayment of Fees and/or Refusal to Pay;Notice - Limited or No Information;",
+      "cited_by_count": 5,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.ica.2017.07.037",
+      "title": "RETRACTED: A structural and functional model of copper(II)-flavonolate ES complex of flavonol 2,4-dioxygenase",
+      "pub_year": 2017,
+      "ret_year": 2018,
+      "reason": "Copyright Claims;False/Forged Authorship;Lack of Approval from Author;Lack of Approval from Company/Institution;",
+      "cited_by_count": 4,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1109/coconet.2018.8476902",
+      "title": "Notice of Retraction: Analysis of Multilayer Perceptron with Rectifier Linear Unit Activation Function",
+      "pub_year": 2018,
+      "ret_year": 2018,
+      "reason": "Compromised Peer Review;",
+      "cited_by_count": 4,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/14651858.cd009173",
+      "title": "Fusion versus arthroplasty in single level cervical degenerative disc disease",
+      "pub_year": 2011,
+      "ret_year": 2015,
+      "reason": "Breach of Policy by Author;Notice - Limited or No Information;Retract and Replace;",
+      "cited_by_count": 2,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1007/s13126-018-0471-1",
+      "title": "RETRACTED ARTICLE: The Amsterdam Guild of Surgeons and the Training of Surgeons in the Early Modern Period",
+      "pub_year": 2018,
+      "ret_year": 2020,
+      "reason": "Euphemisms for Plagiarism;Plagiarism of/in Article;",
+      "cited_by_count": 2,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1134/s0361768819080140",
+      "title": "RETRACTED ARTICLE: DOOR: Distributed Object Oriented Software Restructuring Approach Using Neural Network",
+      "pub_year": 2019,
+      "ret_year": 2020,
+      "reason": "False/Forged Authorship;",
+      "cited_by_count": 2,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1186/s13660-018-1890-9",
+      "title": "RETRACTED ARTICLE: On stability analysis for generalized Minty variational-hemivariational inequality in reflexive Banach spaces",
+      "pub_year": 2018,
+      "ret_year": 2019,
+      "reason": "Euphemisms for Plagiarism;Plagiarism of/in Article;",
+      "cited_by_count": 2,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.porgcoat.2015.02.004",
+      "title": "RETRACTED: Synthesis and characterization of three novel alkoxysilanes and their uses in the acrylate functionalized alkyds through free radical copolymerization",
+      "pub_year": 2015,
+      "ret_year": 2015,
+      "reason": "Duplication of/in Article;Plagiarism of/in Article;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.18334/rp.16.19.1969",
+      "title": "\u0421\u043e\u0432\u0440\u0435\u043c\u0435\u043d\u043d\u044b\u0435 \u0438\u043d\u043d\u043e\u0432\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0435 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0438 \u0432 \u043c\u0430\u043b\u043e\u044d\u0442\u0430\u0436\u043d\u043e\u043c \u0436\u0438\u043b\u0438\u0449\u043d\u043e\u043c \u0441\u0442\u0440\u043e\u0438\u0442\u0435\u043b\u044c\u0441\u0442\u0432\u0435",
+      "pub_year": 2015,
+      "ret_year": 2018,
+      "reason": "Euphemisms for Plagiarism;Plagiarism of Text;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/978-981-10-7140-9_3",
+      "title": "RETRACTED CHAPTER: Changing Paradigm of Probiotics from Functional Foods to Biotherapeutic Agents",
+      "pub_year": 2018,
+      "ret_year": 2018,
+      "reason": "Date of Article and/or Notice Unknown;Euphemisms for Plagiarism;Plagiarism of/in Article;Removed;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s13224-018-1111-y",
+      "title": "RETRACTED ARTICLE: Advances in Diagnosis of Endometrial Hyperplasia",
+      "pub_year": 2018,
+      "ret_year": 2019,
+      "reason": "Date of Article and/or Notice Unknown;Euphemisms for Plagiarism;Plagiarism of/in Article;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.19193/0393-6384_2018_4_139",
+      "title": "The complex cognitive system of executive functioning: A conceptual review",
+      "pub_year": 2018,
+      "ret_year": 2018,
+      "reason": "Concerns/Issues about Referencing/Attributions;Date of Article and/or Notice Unknown;Investigation by Journal/Publisher;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/b978-0-12-814901-0.00015-8",
+      "title": "WITHDRAWN: Multiscale analysis in time series",
+      "pub_year": 2019,
+      "ret_year": 2019,
+      "reason": "Date of Article and/or Notice Unknown;Notice - Limited or No Information;Removed;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.5455/ijmsph.2014.150220144",
+      "title": "[RETRACTED ARTICLE] Post-amputation rehabilitation in an emergency crisis: from preoperative to the community",
+      "pub_year": 2014,
+      "ret_year": 2015,
+      "reason": "Author Unresponsive;Investigation by Journal/Publisher;Plagiarism of/in Article;Publishing Ban;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1007/s13139-014-0305-1",
+      "title": "RETRACTED ARTICLE: A Case Series of Four Patients With Clinically Significant Radiomicrosphere Pneumonitis After Yttrium-90 Radioembolization from the Perspective of Lung Dosimetry",
+      "pub_year": 2014,
+      "ret_year": 2015,
+      "reason": "Error in Methods;Unreliable Data;Unreliable Results and/or Conclusions;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.2991/iccsae-15.2016.109",
+      "title": "RETRACTION: Controlling SMPs Using Metamorphic Symmetries",
+      "pub_year": 2016,
+      "ret_year": 2020,
+      "reason": "Investigation by Journal/Publisher;Investigation by Third Party;Computer-Aided Content or Computer-Generated Content;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1016/j.chest.2017.08.985",
+      "title": "WITHDRAWN: NSAID and Antitussives in Patients With Upper Respiratory Tract Infection-Related Cough: A Good Combination?",
+      "pub_year": 2017,
+      "ret_year": 2018,
+      "reason": "Duplication of/in Article;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.2991/mcei-17.2017.22",
+      "title": "RETRACTION: The Effect of Knowledge-Based Methodologies on Networking",
+      "pub_year": 2017,
+      "ret_year": 2020,
+      "reason": "Investigation by Journal/Publisher;Investigation by Third Party;Computer-Aided Content or Computer-Generated Content;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.18454/irj.2016.50.123",
+      "title": "\u041c\u0415\u0422\u041e\u0414\u0418\u041a\u0410 \u041e\u041f\u0420\u0415\u0414\u0415\u041b\u0415\u041d\u0418\u042f \u0411\u0418\u041e\u041b\u041e\u0413\u0418\u0427\u0415\u0421\u041a\u041e\u0413\u041e \u0412\u041e\u0417\u0420\u0410\u0421\u0422\u0410 \u0421\u0422\u0423\u0414\u0415\u041d\u0422\u041e\u0412",
+      "pub_year": 2016,
+      "ret_year": 2018,
+      "reason": "Duplication of/in Article;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1109/icept47577.2019.246033",
+      "title": "Notice of Violation of IEEE Publication Principles: In-situ study the effect of IMC thickness on tensile behavior of the Cu/Sn0.7Cu/Ni interconnects",
+      "pub_year": 2019,
+      "ret_year": 2020,
+      "reason": "Concerns/Issues about Referencing/Attributions;Date of Article and/or Notice Unknown;Euphemisms for Plagiarism;Investigation by Journal/Publisher;Plagiarism of Text;Taken from Dissertation/Thesis;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1093/ehjci/jex044",
+      "title": "Retraction",
+      "pub_year": 2017,
+      "ret_year": 2017,
+      "reason": "Duplication of/in Article;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1002/2211-5463.12158",
+      "title": "Retracted: MicroRNA\u2010491 and microRNA\u20101306 target hTERT to inhibit proliferation and invasion in ovarian cancer cells",
+      "pub_year": 2016,
+      "ret_year": 2016,
+      "reason": "Concerns/Issues about Data;Concerns/Issues about Results and/or Conclusions;Error in Data;Investigation by Journal/Publisher;Removed;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.17803/1994-1471.2015.60.11.118-124",
+      "title": "Subjects of the Electronic Document Flow",
+      "pub_year": 2015,
+      "ret_year": 2019,
+      "reason": "Euphemisms for Plagiarism;Plagiarism of Text;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1088/1674-1056/26/11/113301",
+      "title": "Optical pumping nuclear magnetic resonance system rotating in a plane parallel to the quantization axis",
+      "pub_year": 2017,
+      "ret_year": 2017,
+      "reason": "Error in Analyses;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1016/j.agrformet.2015.05.008",
+      "title": "WITHDRAWN: Peer review report 1 on \u201cOn the angular dependency of canopy gap fractions in pine, spruce and birch stands\u201d",
+      "pub_year": 2015,
+      "ret_year": 2015,
+      "reason": "Duplication of Content through Error by Journal/Publisher;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1021/acs.jced.6b01027",
+      "title": "Investigation of the Effect of Various Additives on the Clouding Behavior and Thermodynamics of Polyoxyethylene (20) Sorbitan Monooleate in Absence and Presence of Ceftriaxone Sodium Trihydrate Drug",
+      "pub_year": 2017,
+      "ret_year": 2020,
+      "reason": "Error in Analyses;Error in Data;Error in Results and/or Conclusions;",
+      "cited_by_count": 80,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 14
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 26
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 20
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 7
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/14651858.cd006394",
+      "title": "Nasal saline irrigations for the symptoms of chronic rhinosinusitis",
+      "pub_year": 2007,
+      "ret_year": 2016,
+      "reason": "Retract and Replace;",
+      "cited_by_count": 83,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 5
+        }
+      ]
+    },
+    {
+      "doi": "10.1158/1535-7163.mct-08-0432",
+      "title": "Coronarin D, a labdane diterpene, inhibits both constitutive and inducible nuclear factor-\u03baB pathway activation, leading to potentiation of apoptosis, inhibition of invasion, and suppression of osteoclastogenesis",
+      "pub_year": 2008,
+      "ret_year": 2018,
+      "reason": "Concerns/Issues about Data;Duplication of/in Image;Investigation by Company/Institution;",
+      "cited_by_count": 78,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 5
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/npp.2014.110",
+      "title": "RETRACTED ARTICLE: Cannabinoid Type 1 Receptor Availability in the Amygdala Mediates Threat Processing in Trauma Survivors",
+      "pub_year": 2014,
+      "ret_year": 2020,
+      "reason": "Falsification/Fabrication of Data;Falsification/Fabrication of Results;Investigation by ORI;Misconduct - Official Investigation(s) and/or Finding(s);Misconduct by Author;",
+      "cited_by_count": 62,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 15
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 10
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1562/2005-04-11-ra-487",
+      "title": "Retracted: Epigallocatechin\u20103\u2010Gallate Inhibits Photocarcinogenesis Through Inhibition of Angiogenic Factors and Activation of CD8+ T Cells in Tumors",
+      "pub_year": 2005,
+      "ret_year": 2018,
+      "reason": "Investigation by Company/Institution;Manipulation of Images;Original Data and/or Images not Provided and/or not Available;Unreliable Results and/or Conclusions;",
+      "cited_by_count": 65,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 4
+        }
+      ]
+    },
+    {
+      "doi": "10.1097/pra.0000000000000106",
+      "title": "Efficacy of Ketamine in Bipolar Depression: Systematic Review and Meta-analysis Retracted",
+      "pub_year": 2015,
+      "ret_year": 2018,
+      "reason": "Error in Data;Investigation by Journal/Publisher;Objections by Third Party;",
+      "cited_by_count": 46,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 11
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 13
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 10
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 5
+        }
+      ]
+    },
+    {
+      "doi": "10.4103/1658-354x.82782",
+      "title": "Analgesic properties of a dexmedetomidine infusion after uvulopalatopharyngoplasty in patients with obstructive sleep apnea",
+      "pub_year": 2011,
+      "ret_year": 2020,
+      "reason": "Duplication of/in Article;",
+      "cited_by_count": 44,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s13277-015-3317-2",
+      "title": "MiR-335 acts as a potential tumor suppressor miRNA via downregulating ROCK1 expression in hepatocellular carcinoma",
+      "pub_year": 2015,
+      "ret_year": 2017,
+      "reason": "Compromised Peer Review;Investigation by Journal/Publisher;",
+      "cited_by_count": 38,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 8
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 11
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.vaccine.2013.03.066",
+      "title": "RETRACTED: Development of live attenuated Streptococcus agalactiae as potential vaccines by selecting for resistance to sparfloxacin",
+      "pub_year": 2013,
+      "ret_year": 2016,
+      "reason": "Investigation by Third Party;Manipulation of Images;",
+      "cited_by_count": 37,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 5
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.neucom.2016.07.081",
+      "title": "RETRACTED: Camouflage texture design based on its camouflage performance evaluation",
+      "pub_year": 2017,
+      "ret_year": 2019,
+      "reason": "Error in Text;",
+      "cited_by_count": 25,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.resuscitation.2019.01.016",
+      "title": "WITHDRAWN: Epinephrine for out of hospital cardiac arrest: A systematic review and meta-analysis of randomized controlled trials",
+      "pub_year": 2019,
+      "ret_year": 2019,
+      "reason": "Error by Journal/Publisher;",
+      "cited_by_count": 20,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0017123",
+      "title": "uPAR/Cathepsin B Overexpression Reverse Angiogenesis by Rescuing FAK Phosphorylation in uPAR/Cathepsin B Down Regulated Meningioma",
+      "pub_year": 2011,
+      "ret_year": 2020,
+      "reason": "Concerns/Issues about Data;Copyright Claims;Duplication of/in Image;",
+      "cited_by_count": 18,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.bios.2015.12.053",
+      "title": "RETRACTED: Graphene quantum dots decorated CdS doped graphene oxide sheets in dual action mode: As initiator and platform for designing of nimesulide imprinted polymer",
+      "pub_year": 2015,
+      "ret_year": 2018,
+      "reason": "Concerns/Issues about Data;Concerns/Issues about Results and/or Conclusions;Duplication of/in Image;Investigation by Journal/Publisher;Manipulation of Images;Objections by Third Party;",
+      "cited_by_count": 17,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 4
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/rmv.1863",
+      "title": "Retracted: Ebola virus: an introduction and its pathology",
+      "pub_year": 2015,
+      "ret_year": 2017,
+      "reason": "Euphemisms for Plagiarism;Plagiarism of/in Article;",
+      "cited_by_count": 16,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 5
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fcimb.2015.00057",
+      "title": "RETRACTED: Synergistic combination of violacein and azoles that leads to enhanced killing of major human pathogenic dermatophytic fungi Trichophyton rubrum",
+      "pub_year": 2015,
+      "ret_year": 2017,
+      "reason": "Compromised Peer Review;",
+      "cited_by_count": 15,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 8
+        }
+      ]
+    },
+    {
+      "doi": "10.1111/j.1469-7580.2010.01321.x",
+      "title": "Balancing the spatial demands of the developing dentition with the mechanical demands of the catarrhine mandibular symphysis: Dental development and mandibular biomechanics",
+      "pub_year": 2010,
+      "ret_year": 2015,
+      "reason": "Error in Data;Error in Methods;Unreliable Data;Unreliable Results and/or Conclusions;Upgrade/Update of Prior Notice(s);",
+      "cited_by_count": 15,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/cjoc.201100445",
+      "title": "Retracted: A Facile Synthetic Route to New Fluorinated Building\u2010Blocks of 1\u2010Fluoroalkynes and 1\u2010Fluorodiynes",
+      "pub_year": 2012,
+      "ret_year": 2015,
+      "reason": "Concerns/Issues about Authorship/Affiliation;Lack of Approval from Author;",
+      "cited_by_count": 14,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 5
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2012,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s11051-016-3710-9",
+      "title": "RETRACTED ARTICLE: The effect of the electronic structure, phase transition, and localized dynamics of atoms in the formation of tiny particles of gold",
+      "pub_year": 2017,
+      "ret_year": 2017,
+      "reason": "Error by Journal/Publisher;",
+      "cited_by_count": 11,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2020,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/10570314.2011.651251",
+      "title": "The Influence of Cultural Congruency, Communication, and Work Alienation on Employee Satisfaction and Commitment in Mexican Organizations",
+      "pub_year": 2012,
+      "ret_year": 2015,
+      "reason": "Duplication of/in Article;Euphemisms for Duplication;Investigation by Journal/Publisher;",
+      "cited_by_count": 10,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/joe.21595",
+      "title": "Retracted: A Conceptual Model of the Relationship Between Market Orientation and Supply Chain Performance",
+      "pub_year": 2014,
+      "ret_year": 2015,
+      "reason": "Euphemisms for Plagiarism;Plagiarism of/in Article;",
+      "cited_by_count": 6,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s00408-013-9509-x",
+      "title": "RETRACTED ARTICLE: Protein\u2013Protein Interaction Network Analysis in Chronic Obstructive Pulmonary Disease",
+      "pub_year": 2013,
+      "ret_year": 2015,
+      "reason": "Compromised Peer Review;Investigation by Journal/Publisher;",
+      "cited_by_count": 6,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/23311916.2015.1017243",
+      "title": "RETRACTED ARTICLE: Dynamic voltage restorer controller using grade algorithm",
+      "pub_year": 2015,
+      "ret_year": 2015,
+      "reason": "Author Unresponsive;Concerns/Issues about Referencing/Attributions;Euphemisms for Plagiarism;Plagiarism of/in Article;",
+      "cited_by_count": 5,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1155/2014/654578",
+      "title": "Is Hippocampus Susceptible to Antinociceptive Tolerance to NSAIDs Like the Periaqueductal Grey?",
+      "pub_year": 2014,
+      "ret_year": 2015,
+      "reason": "Duplication of/in Article;Euphemisms for Duplication;",
+      "cited_by_count": 4,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2015,
+          "cited_by_count": 3
+        }
+      ]
+    },
+    {
+      "doi": "10.1155/2016/7386453",
+      "title": "Oxygen Mass Transfer in an Aerated Stirred Tank with Double Impellers: A Generalized Correlation Including Spacing Impact",
+      "pub_year": 2016,
+      "ret_year": 2017,
+      "reason": "Concerns/Issues about Data;Lack of Approval from Company/Institution;",
+      "cited_by_count": 4,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1515/amm-2016-0039",
+      "title": "Antibacterial Composite Layers on Ti: Role of ZnO Nanoparticles",
+      "pub_year": 2016,
+      "ret_year": 2016,
+      "reason": "Duplication of/in Article;",
+      "cited_by_count": 4,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.14802/jmd.11008",
+      "title": "Syndrome of Inappropriate Antidiuretic Hormone Secretion Associated with Pramipexole in a Patient with Parkinson\u2019s Disease",
+      "pub_year": 2011,
+      "ret_year": 2015,
+      "reason": "Duplication of Content through Error by Journal/Publisher;",
+      "cited_by_count": 3,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s13277-015-4586-5",
+      "title": "RETRACTED ARTICLE: Clinical significance and expression of the PRSS3 and Wiskott\u2013Aldrich syndrome protein family verprolin-homologous protein 1 for the early detection of epithelial ovarian cancer",
+      "pub_year": 2015,
+      "ret_year": 2016,
+      "reason": "Compromised Peer Review;Investigation by Journal/Publisher;",
+      "cited_by_count": 3,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/s2212-5671(15)00314-7",
+      "title": "RETRACTED: Sustainability of Social Enterprises: A Discourse Analysis",
+      "pub_year": 2015,
+      "ret_year": 2015,
+      "reason": "Concerns/Issues about Data;Error in Analyses;Error in Methods;Objections by Third Party;",
+      "cited_by_count": 3,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2016,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1177/1071100718766658",
+      "title": "RETRACTED: Comparison of Screws to Plate-and-Screw Constructs for Midfoot Arthrodesis",
+      "pub_year": 2018,
+      "ret_year": 2019,
+      "reason": "False/Forged Authorship;Lack of IRB/IACUC Approval and/or Compliance;",
+      "cited_by_count": 3,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.gene.2016.10.012",
+      "title": "WITHDRAWN: Selection of reference genes in five types of human tissues for normalization of gene expression studies in infectious diseases",
+      "pub_year": 2016,
+      "ret_year": 2016,
+      "reason": "Notice - Limited or No Information;Removed;",
+      "cited_by_count": 2,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s13277-013-1001-y",
+      "title": "Association of XRCC1 gene single nucleotide polymorphisms and susceptibility to pancreatic cancer in Chinese",
+      "pub_year": 2013,
+      "ret_year": 2017,
+      "reason": "Compromised Peer Review;Investigation by Journal/Publisher;",
+      "cited_by_count": 2,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2014,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.2298/abs0502075r",
+      "title": "7-nitroindazole, a selective neuronal nitric oxide synthase inhibitore in vivo, prevents kainate-induced intrahippocampal neurotoxicity",
+      "pub_year": 2005,
+      "ret_year": 2016,
+      "reason": "Euphemisms for Plagiarism;Investigation by Company/Institution;Plagiarism of Data;",
+      "cited_by_count": 2,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.3389/fncel.2017.00258",
+      "title": "RETRACTED: DA Negatively Regulates IGF-I Actions Implicated in Cognitive Function via Interaction of PSD95 and nNOS in Minimal Hepatic Encephalopathy",
+      "pub_year": 2017,
+      "ret_year": 2018,
+      "reason": "Author Unresponsive;Investigation by Journal/Publisher;Manipulation of Images;",
+      "cited_by_count": 2,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/cphc.201701187",
+      "title": "Retracted: Molecular Motions and Interactions in Aqueous Solutions of Thymosin\u2010\u03b2 4, Stabilin C\u2010Terminal Domain (CTD) and Their 1:1 Complex Studied by 1 H NMR Spectroscopy",
+      "pub_year": 2018,
+      "ret_year": 2020,
+      "reason": "Error in Results and/or Conclusions;",
+      "cited_by_count": 2,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s12144-020-00976-x",
+      "title": "RETRACTED ARTICLE: What are postgraduates like in the eyes of their supervisors?\u2014The content, structure, and measurement of supervisors\u2019 implicit followership theories",
+      "pub_year": 2020,
+      "ret_year": 2020,
+      "reason": "Date of Article and/or Notice Unknown;Error in Analyses;Error in Data;Error in Results and/or Conclusions;Compromised Peer Review;Rogue Editor;",
+      "cited_by_count": 2,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2022,
+          "cited_by_count": 2
+        }
+      ]
+    },
+    {
+      "doi": "10.33920/med-13-2002-06",
+      "title": "Study of phenolic and polyphenolic compounds from the bark and leaves of bird cherry (Padus avium Mill.) growing in the Moscow Oblast",
+      "pub_year": 2020,
+      "ret_year": 2020,
+      "reason": "Lack of Approval from Author;",
+      "cited_by_count": 2,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.jafrearsci.2015.12.009",
+      "title": "RETRACTED: Sapphirine and fluid inclusions in Tel Thanoun mantle xenoliths,Syria",
+      "pub_year": 2015,
+      "ret_year": 2018,
+      "reason": "Complaints about Author;Concerns/Issues about Authorship/Affiliation;Concerns/Issues about Referencing/Attributions;Ethical Violations by Author;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s00380-016-0878-y",
+      "title": "RETRACTED ARTICLE: TIEG1 suppression enhances the therapeutic efficacy of human adipose-derived mesenchymal stem cells in myocardial infarct repair",
+      "pub_year": 2016,
+      "ret_year": 2016,
+      "reason": "Contamination of Materials;Error in Materials;Unreliable Results and/or Conclusions;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s40996-019-00287-7",
+      "title": "RETRACTED ARTICLE: Uncertainty Analysis of a Continuous Hydrological Model Using DREAM-ZS Algorithm",
+      "pub_year": 2019,
+      "ret_year": 2019,
+      "reason": "Date of Article and/or Notice Unknown;Duplication of Data;Duplication of Text;",
+      "cited_by_count": 1,
+      "is_retracted_openalex": true,
+      "counts_by_year": [
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        }
+      ]
+    },
+    {
+      "doi": "10.3740/mrsk.2014.24.4.201",
+      "title": "Analysis of the Strength Property for TiC-Mo Composites at High Temperature",
+      "pub_year": 2014,
+      "ret_year": 2017,
+      "reason": "Notice - Lack of;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1097/sla.0000000000000484",
+      "title": "Reply to Letter",
+      "pub_year": 2014,
+      "ret_year": 2015,
+      "reason": "Error by Journal/Publisher;Miscommunication with/by Third Party;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.18454/irj.2016.53.068",
+      "title": "\u041d\u0415\u0421\u041f\u0415\u0426\u0418\u0424\u0418\u0427\u0415\u0421\u041a\u0418\u0415 \u041c\u0415\u0425\u0410\u041d\u0418\u0417\u041c\u042b \u0417\u0410\u0429\u0418\u0422\u042b",
+      "pub_year": 2016,
+      "ret_year": 2018,
+      "reason": "Duplication of/in Article;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1016/j.cancergen.2016.05.069",
+      "title": "WITHDRAWN: Scientific Program",
+      "pub_year": 2016,
+      "ret_year": 2016,
+      "reason": "Date of Article and/or Notice Unknown;Notice - Limited or No Information;Removed;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    },
+    {
+      "doi": "10.1016/j.agrformet.2015.07.014",
+      "title": "WITHDRAWN: Peer review report 1 On \u201cCarbon and water fluxes in an arid-zone Acacia savanna woodland: an analyses of seasonal patterns and responses to rainfall events\u201d",
+      "pub_year": 2015,
+      "ret_year": 2016,
+      "reason": "Duplication of Content through Error by Journal/Publisher;",
+      "cited_by_count": 0,
+      "is_retracted_openalex": true,
+      "counts_by_year": []
+    }
+  ]
+}
