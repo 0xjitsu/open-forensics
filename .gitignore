@@ -1,4 +1,5 @@
 data/retraction_watch.csv
+data/v2/flora_filtered.csv
 data/*.part
 papers/
 reports/*.md
