@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# One command: ./check <PDF | DOI | arXiv id | PMC id>
+set -euo pipefail
+cd "$(dirname "$0")"
+if [ $# -lt 1 ]; then echo "usage: ./check <PDF path | DOI | arXiv id | PMC id>"; exit 1; fi
+out=$(python3 forensics.py "$@")
+echo "Report: $out"

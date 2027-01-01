@@ -1,0 +1,7 @@
+data/retraction_watch.csv
+data/*.part
+papers/
+reports/*.md
+reports/*.json
+__pycache__/
+*.pyc
