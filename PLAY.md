@@ -103,3 +103,48 @@ The unchanged starter scores 0.621 as a detective (higher is better) and 0.562 a
 - Run the full experiment: `python3 scripts/download_v2_data.py && make reproduce`. The download is about 84 MB.
 - Read [VALIDATION.md](VALIDATION.md) to learn how to share your entry.
 - Building an agent? Start with [AGENTS.md](AGENTS.md).
+
+---
+
+## 4. Forest of Trust — Play the Reverse (Regrowth!)
+
+Everything above looks at how science decays: fakes, shrinking effects, and retracted papers that keep getting cited like zombies. **Forest of Trust** flips the whole game upside down. Instead of watching a forest get cut down, your job is to **grow trustworthy science back**, tile by tile.
+
+It is inspired by **Costa Rica**, which turned severe deforestation around using three simple rules working together:
+1. **Don't cut old growth** (Forestry Law 7575, 1996) -> Protect findings that have been replicated again and again.
+2. **Keep protected parks and corridors** (SINAC, ~26.6% of land) -> Open Data Commons where data, code, and preregistrations are shared openly.
+3. **Tax damage to pay stewards** (3.5% fuel tax under Law 8114 -> FONAFIFO PSA) -> A small levy on paper mills and zombie citations funds replication credits.
+
+### How to play (ELI5)
+
+Every square on the **8x8 board (64 tiles)** is a **real scientific study** from FORRT FLORA, the Reproducibility Project: Psychology (RPP), OpenAlex retracted papers, or Retraction Watch paper mills.
+
+- `O` **Old Growth**: replicated and sturdy. Protect it and loggers cannot touch it.
+- `T` **Canopy**: a replicated finding. Counts toward your **Trust Cover %**.
+- `s` **Sapling**: mixed evidence. Replicate it to grow canopy, or loggers will knock it down.
+- `.` **Clearing**: failed or unchecked study. Replicate or connect it to an Open Data Commons.
+- `X` **Logged / Zombie**: a real retracted or paper-mill paper. Quarantine it so its bad citations stop spreading.
+
+You start at **21.9% Trust Cover** (14 healthy forest tiles out of 64). Your goal is to reach **59% or higher**.
+
+### Three copy-paste commands
+
+1. **Watch the forest regrow (ASCII map):**
+```bash
+python3 -m forest play --seed 42 --turns 15 --strategy psa_balanced
+```
+
+2. **Compare 4 strategies (doing nothing vs naive vs Costa Rica PSA):**
+```bash
+python3 -m forest simulate --seed 42 --turns 25
+```
+
+3. **Play headless as an agent or script (JSON):**
+```bash
+python3 -m forest play --json --seed 42 --turns 25
+```
+
+For turn-by-turn interactive agent play (send one JSON action per line on stdin, e.g. `{"action": "quarantine", "x": 3, "y": 1}`, `{"action": "open_commons", "x": 1, "y": 0}`, `{"action": "replicate", "x": 2, "y": 0}`, `{"action": "step"}`):
+```bash
+python3 -m forest play --interactive --json --seed 42
+```

@@ -65,3 +65,25 @@ Copy [leaderboard/starter.py](leaderboard/starter.py) to a new file in `leaderbo
 make test
 python3 scripts/download_v2_data.py && make reproduce
 ```
+
+## Forest of Trust (Headless Regrowth Game)
+
+Play or benchmark the regrowth reversal of v2 with deterministic seeds and strict JSON output:
+
+```bash
+python3 -m forest status --json
+python3 -m forest simulate --seed 42 --turns 25 --json
+python3 -m forest play --seed 42 --turns 25 --strategy psa_balanced --json
+python3 -m forest play --interactive --json --seed 42
+```
+
+- **Interactive JSON-lines protocol** (`--interactive --json`): emits `{"event": "ready", "state": {...}}` on startup, then reads one JSON object per line from stdin and prints one JSON response line.
+- **Valid actions**:
+  - `{"action": "replicate", "x": 0..7, "y": 0..7}` (cost 3 PSA)
+  - `{"action": "protect", "x": 0..7, "y": 0..7}` (cost 4 PSA; canopy/old_growth only)
+  - `{"action": "open_commons", "x": 0..7, "y": 0..7}` (cost 5 PSA; non-logged tiles)
+  - `{"action": "quarantine", "x": 0..7, "y": 0..7}` (cost 2 PSA; logged tiles; earns levy bounty)
+  - `{"action": "set_levy", "rate": 0.0..10.0}` (cost 0; default 3.5%)
+  - `{"action": "step"}` (advance one year)
+  - `{"action": "state"}` (return full board state)
+  - `{"action": "quit"}` (exit cleanly)
