@@ -16,3 +16,6 @@ test:
 leaderboard-demo:
 	python3 -m v2.score_submission --mode detector --module leaderboard.example_detector
 	python3 -m v2.score_submission --mode forger --module leaderboard.example_forger
+
+forest:
+	python3 -m forest simulate --seed 42 --turns 25
